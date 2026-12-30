@@ -1,0 +1,1 @@
+{"stock":{"DEMO-A":100},"orders":[{"order_id":"ORD-001","sku":"DEMO-A","quantity":12,"unit_price":"45.50"}],"transitions":[{"order_id":"ORD-001","status":"confirmed"},{"order_id":"ORD-001","status":"dispatched"}]}
