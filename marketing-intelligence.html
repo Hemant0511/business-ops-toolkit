@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeadLens | Campaign Intelligence</title>
+<style>
+:root{--navy:#102538;--ink:#142638;--muted:#587083;--accent:#00a88a;--light:#e4f7f3;--paper:#f4f7fa;--line:#dbe5eb;--white:#fff;--amber:#a95f11;--blue:#3379b5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select,input{font:inherit}button,select,input[type=range]{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,tr:focus-visible{outline:3px solid #00a88a;outline-offset:3px}button{border:0;border-radius:8px;padding:10px 15px;font-weight:750}header{background:var(--navy);color:#fff;padding:28px max(24px,calc((100vw - 1280px)/2));border-bottom:5px solid var(--accent)}.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand-mark{display:flex;gap:10px;align-items:center;font-size:23px;font-weight:850;letter-spacing:-.06em}.logo{width:35px;height:35px;border-radius:10px;background:var(--accent);display:grid;place-items:center;font-weight:900;color:var(--navy)}.chip{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;padding:8px 11px;border:1px solid #456073;border-radius:99px;color:#c7e3e2}h1{font-size:clamp(28px,4vw,44px);line-height:1.12;margin:24px 0 6px;letter-spacing:-.045em}header p{margin:0;color:#c5d6e2;max-width:800px}.wrap{max-width:1328px;margin:auto;padding:25px 24px 45px}.topbar{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:15px;margin-bottom:19px}.eyebrow{font-size:11px;font-weight:850;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;margin-bottom:5px}h2{font-size:22px;line-height:1.15;margin:0;letter-spacing:-.035em}.small{font-size:12px;color:var(--muted)}label{font-size:12px;font-weight:700;color:var(--muted);display:block}select,input[type=search]{border:1px solid #b8c9d3;background:white;color:var(--ink);border-radius:8px;padding:9px 12px;margin-top:5px}select{max-width:100%}.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin-bottom:18px}.metric,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 9px #18395306}.metric{padding:17px 16px;min-width:0;position:relative}.metric:before{content:"";display:block;position:absolute;top:17px;right:16px;width:8px;height:8px;background:var(--accent);border-radius:50%}.metric .label{font-size:12px;text-transform:uppercase;color:var(--muted);font-weight:750;letter-spacing:.05em}.big{font-variant-numeric:tabular-nums;font-weight:850;font-size:clamp(23px,2.8vw,34px);line-height:1.15;margin:9px 0 6px;letter-spacing:-.06em}.metric .foot{font-size:12px;color:var(--muted)}.row{display:grid;grid-template-columns:1.5fr 1fr;gap:17px;margin-bottom:17px}.card{padding:20px;min-width:0}h3{margin:0 0 5px;font-size:17px;line-height:1.25;letter-spacing:-.02em}.chart{margin-top:20px;display:grid;gap:14px}.barrow{display:grid;grid-template-columns:135px 1fr 70px;align-items:center;gap:10px;font-size:13px}.barrow strong{font-weight:700}.track{height:13px;background:#eaf0f3;border-radius:5px;overflow:hidden}.fill{height:100%;border-radius:5px;background:var(--accent);min-width:0}.fill.blue{background:var(--blue)}.barval{font-variant-numeric:tabular-nums;text-align:right;font-weight:800}.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:15px}.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--accent)}.legend .second:before{background:var(--blue)}.funnel{margin-top:19px;display:grid;gap:11px}.funnel div{display:flex;align-items:center;gap:10px}.funnel .barrow{display:grid;grid-template-columns:82px 1fr 40px}.funnel .fill{background:var(--blue)}.funnel .barrow:last-child .fill{background:var(--accent)}.table-wrap{overflow-x:auto;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap;text-align:left}th{padding:10px 11px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f1f6f8}td{border-bottom:1px solid #edf2f5;padding:11px;vertical-align:middle}tr:last-child td{border-bottom:none}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.tag{font-size:11px;border-radius:6px;padding:4px 7px;background:#e7f5f1;font-weight:750;color:#176c5d}.tag.neutral{background:#e9edf4;color:#445b72}.tag.warn{background:#fff3df;color:#885319}.callout{border-left:4px solid var(--accent);background:#ecf8f5;padding:13px 15px;border-radius:0 9px 9px 0;margin:17px 0 0;font-size:13px}.controls{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-top:17px}.controls label{flex:1;min-width:130px}.controls input[type=search],.controls select{width:100%}.controls input[type=range]{width:100%;margin-top:12px;accent-color:var(--accent)}.btn{background:var(--navy);color:#fff}.btn:hover{background:#23465d}.btn.ghost{background:#e8f0f3;color:var(--ink)}.queue{margin-top:17px}.score{font-weight:850;color:#13786b}.smallbar{width:65px;background:#eaf0f3;border-radius:4px;height:7px;margin-top:4px;overflow:hidden}.smallbar i{display:block;background:var(--accent);height:7px}.detail{margin-top:14px;background:#f2f6f9;border:1px solid var(--line);border-radius:11px;padding:15px}.detail h4{margin:0 0 9px;font-size:16px}.detail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.detail-grid div{background:white;padding:10px;border-radius:7px}.detail-grid strong{display:block;font-size:20px;color:var(--navy)}.detail-grid span{font-size:12px;color:var(--muted)}.queue button.link{background:none;color:#126c88;text-decoration:underline;padding:0;text-align:left}.footnotes{margin:22px 0 0;color:var(--muted);font-size:12px}.footnotes details{border-top:1px solid var(--line);padding:14px 0}.footnotes summary{cursor:pointer;font-weight:750;color:var(--ink);font-size:14px}.footer{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:17px;margin-top:16px;flex-wrap:wrap}.empty{text-align:center;padding:28px;color:var(--muted)}.pass{color:#187361;font-weight:750}.fail{color:#b91c1c;font-weight:750}.skip{position:absolute;left:-10000px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:2}
+@media(max-width:900px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.row{grid-template-columns:1fr}.barrow{grid-template-columns:110px 1fr 60px}}@media(max-width:560px){.wrap{padding:17px 12px 32px}header{padding:22px 17px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{padding:13px}.metric:last-child{grid-column:1/-1}.card{padding:15px}.detail-grid{grid-template-columns:repeat(2,1fr)}.controls label{min-width:100%}.btn{width:100%}.topbar label{width:100%}.topbar select{width:100%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header><div class="brand"><span class="brand-mark"><span class="logo" aria-hidden="true">L</span>LeadLens</span><span class="chip">Synthetic demo · No live connections</span></div><h1>Marketing Lead Intelligence</h1><p>Campaign performance and a transparent, consent-aware follow-up queue. A business operations portfolio prototype by Hemant, with AI-assisted implementation.</p></header>
+<main id="main" class="wrap">
+<div class="topbar"><div><div class="eyebrow">01 / Performance overview · December 2026</div><h2>Campaign command centre</h2><div class="small">Filters update all KPI cards, campaign comparisons and the review queue.</div></div><label>Campaign scope<select id="campaign"><option value="all">All campaigns</option></select></label></div>
+<section class="metrics" aria-label="Campaign KPIs" id="metrics"></section>
+<div class="row">
+<section class="card"><h3>Return on campaign spend</h3><p class="small">Attributed booked revenue divided by attributable spend; not profit or causal lift.</p><div class="chart" id="bars" aria-label="Campaign return on ad spend"></div><div class="legend"><span>Observed ratio in synthetic dataset</span></div></section>
+<section class="card"><h3>Qualification funnel</h3><p class="small">Cumulative milestone counts from deduplicated leads.</p><div class="funnel" id="funnel" aria-label="Lead qualification funnel"></div></section>
+</div>
+<section class="card"><h3>Campaign-level economics</h3><p class="small">CPL = spend / leads · CAC = spend / wins · ROAS = revenue / spend</p><div class="table-wrap"><table><thead><tr><th>Campaign</th><th class="num">Spend</th><th class="num">Leads</th><th class="num">MQL</th><th class="num">SQL</th><th class="num">Won</th><th class="num">CPL</th><th class="num">CAC</th><th class="num">ROAS</th></tr></thead><tbody id="campaign-rows"></tbody></table></div><div class="callout" id="insight" role="status"></div></section>
+<section class="card queue"><div class="eyebrow">02 / Sales operations</div><h3>Prioritised lead review queue</h3><p class="small">A deterministic 0–100 point model prioritises high-fit, engaged leads for human review. Closed records and opt-outs are suppressed.</p>
+<div class="controls"><label>Search fictional leads<input id="search" type="search" placeholder="e.g. Account 03"></label><label>Stage<select id="stage"><option value="all">All active stages</option><option>NEW</option><option>ENGAGED</option><option>MQL</option><option>SQL</option></select></label><label>Minimum score: <span id="minimum-label">60</span><input id="minimum" type="range" min="0" max="100" step="5" value="60"></label><button id="reset" class="btn ghost">Reset filters</button><button id="export" class="btn">Export review CSV</button></div>
+<div id="queue-meta" class="small" role="status" style="margin-top:12px"></div><div class="table-wrap"><table><thead><tr><th>Lead</th><th>Campaign</th><th>Stage</th><th>Score</th><th>Last activity</th><th>Recommended next step</th></tr></thead><tbody id="queue-rows"></tbody></table></div><div id="detail" class="detail" hidden></div>
+</section>
+<div class="footnotes">
+<details><summary>How the score works · Method and data quality</summary><p>Fit 0–40 points (company fit 0–25, role fit 0–15); Engagement 0–30 (events × 5, capped at 30); Intent 0–20 (stage-specific); Recency 0–10 (days since last update). Total is capped at 100. Model is transparent, not trained AI or a predicted probability. Equal scores use latest activity, then stable lead ID. All identifiers and activity are fictional. Duplicate records are collapsed to the latest observation, but any explicit opt-out suppresses the lead. Campaign metrics include historical activity even when a lead has since opted out. Never infer consent from engagement.</p><p>Selected campaign spend is a fixed illustrative input; lead metrics are attributed to the latest campaign assignment in the synthetic data. Revenue is booked revenue only on won records. A zero denominator produces an unavailable value (—), not a zero estimate. No real contact IDs, inboxes, CRM credentials, sending or tracking integrations are present.</p></details>
+<details><summary>Developer verification · <span id="test-summary">Checking</span></summary><p>The embedded test suite executes on page load and can be run headlessly via Node by extracting the engine script. The user interface is local-only and makes no network calls.</p><ul id="test-list"></ul></details>
+<div class="footer"><span>LeadLens / Marketing automation portfolio · MIT-compatible prototype · Synthetic data only</span><span>Human review required · No autonomous outreach</span></div></div>
+</main>
+<script id="engine">
+/* Standalone, dependency-free engine. Node tests can export via CommonJS. */
+const LeadLens = (() => {
+  "use strict";
+  const campaigns = [
+    {id:"linkedin",name:"LinkedIn ABM",spend:48000},
+    {id:"webinar",name:"Product Webinar",spend:36000},
+    {id:"partner",name:"Partner Referrals",spend:18000},
+    {id:"search",name:"Search Campaign",spend:28000}
+  ];
+  const stages = ["NEW","ENGAGED","MQL","SQL","WON","LOST"];
+  const paths = [
+    ["WON","WON","SQL","SQL","MQL","MQL","ENGAGED","ENGAGED","NEW","LOST","MQL","NEW"],
+    ["WON","SQL","MQL","MQL","ENGAGED","NEW","ENGAGED","LOST","MQL","NEW","NEW","SQL"],
+    ["WON","WON","WON","SQL","MQL","MQL","ENGAGED","NEW","SQL","LOST","ENGAGED","MQL"],
+    ["WON","SQL","MQL","NEW","NEW","ENGAGED","ENGAGED","MQL","NEW","LOST","NEW","ENGAGED"]
+  ];
+  const cap = (n,low,high) => Math.max(low,Math.min(high,n));
+  const ratio = (n,d) => d>0?n/d:null;
+  const round2 = n => n===null?null:Math.round((n+Number.EPSILON)*100)/100;
+  function sample() {
+    const rows = [];
+    campaigns.forEach((c,ci)=>paths[ci].forEach((stage,i)=>{
+      const k=ci*12+i+1;
+      const mql=["MQL","SQL","WON","LOST"].includes(stage);
+      const sql=["SQL","WON","LOST"].includes(stage);
+      rows.push({id:"L-"+String(k).padStart(3,"0"),account:"Account "+String(k).padStart(2,"0"),campaign:c.id,stage,mql,sql,consent:k%11!==0,fit:10+(k*7%16),role:5+(k*3%11),events:1+(k*5%8),days:k*3%23,revenue:stage==="WON"?30000+(k*9000%42000):0,updated:k+100});
+    }));
+    // Add a stale duplicate and an older opt-out: consent suppression survives deduplication.
+    rows.push({...rows[4],stage:"NEW",mql:false,sql:false,events:1,updated:10});
+    rows.push({...rows[8],consent:false,updated:12});
+    return rows;
+  }
+  function dedupe(rows) {
+    const map=new Map(),blocked=new Set();
+    for(const r of rows) {
+      if(!r.id || !stages.includes(r.stage) || !campaigns.some(c=>c.id===r.campaign)) throw new Error("Invalid lead record");
+      if(r.consent!==true) blocked.add(r.id);
+      if(!map.has(r.id)||r.updated>map.get(r.id).updated) map.set(r.id,{...r});
+    }
+    return [...map.values()].map(r=>({...r,consent:r.consent===true&&!blocked.has(r.id)}));
+  }
+  function score(r){
+    if(r.consent!==true||["WON","LOST"].includes(r.stage))return null;
+    const fit=cap(r.fit,0,25)+cap(r.role,0,15);
+    const engagement=cap(r.events*5,0,30);
+    const intent={NEW:0,ENGAGED:5,MQL:12,SQL:20}[r.stage]??0;
+    const recency=cap(10-r.days,0,10);
+    return {fit,engagement,intent,recency,total:cap(fit+engagement+intent+recency,0,100)};
+  }
+  function campaignStats(rows,campaignIds=campaigns.map(c=>c.id)){
+    return campaigns.filter(c=>campaignIds.includes(c.id)).map(c=>{
+      const leads=rows.filter(r=>r.campaign===c.id);
+      const won=leads.filter(r=>r.stage==="WON");
+      const revenue=won.reduce((s,r)=>s+r.revenue,0);
+      return {...c,leads:leads.length,mql:leads.filter(r=>r.mql).length,sql:leads.filter(r=>r.sql).length,won:won.length,revenue,cpl:round2(ratio(c.spend,leads.length)),cac:round2(ratio(c.spend,won.length)),roas:round2(ratio(revenue,c.spend))};
+    });
+  }
+  function totals(stats){
+    const out={leads:0,mql:0,sql:0,won:0,spend:0,revenue:0};
+    for(const r of stats)for(const k of Object.keys(out))out[k]+=r[k];
+    return {...out,cpl:round2(ratio(out.spend,out.leads)),cac:round2(ratio(out.spend,out.won)),roas:round2(ratio(out.revenue,out.spend)),winRate:round2(ratio(out.won*100,out.leads))};
+  }
+  function queue(rows,{campaign="all",stage="all",minimum=0,search=""}={}){
+    const term=String(search).toLowerCase().trim();
+    return rows.filter(r=>(campaign==="all"||r.campaign===campaign)&&(stage==="all"||r.stage===stage)&&(!term||(r.id+" "+r.account).toLowerCase().includes(term)))
+      .map(r=>({...r,score:score(r)})).filter(r=>r.score!==null&&r.score.total>=minimum)
+      .sort((a,b)=>b.score.total-a.score.total||a.days-b.days||a.id.localeCompare(b.id));
+  }
+  function next(r){return {NEW:"Review fit and permission",ENGAGED:"Review interest and ask to connect",MQL:"Qualify need and timing",SQL:"Prepare discovery follow-up"}[r.stage]||"No action";}
+  function tests(){
+    const raw=sample(),rows=dedupe(raw),s=campaignStats(rows),t=totals(s);
+    const checks=[
+      ["50 observations collapse to 48 unique leads",raw.length===50&&rows.length===48],
+      ["Stale duplicate cannot override latest stage",rows.find(r=>r.id==="L-005").stage==="MQL"],
+      ["Any explicit opt-out suppresses a duplicate",rows.find(r=>r.id==="L-009").consent===false],
+      ["No opt-outs or closed leads enter the queue",queue(rows).every(r=>r.consent&&!["WON","LOST"].includes(r.stage))],
+      ["Score stays in range and orders consistently",queue(rows).every((r,i,a)=>r.score.total>=0&&r.score.total<=100&&(i===0||a[i-1].score.total>=r.score.total))],
+      ["Campaign and stage filters apply",queue(rows,{campaign:"partner",stage:"SQL",minimum:0}).every(r=>r.campaign==="partner"&&r.stage==="SQL")&&queue(rows,{campaign:"partner",stage:"SQL",minimum:0}).length>0],
+      ["Threshold and search filter apply",queue(rows,{minimum:80}).every(r=>r.score.total>=80)&&queue(rows,{search:"nonexistent"}).length===0],
+      ["Portfolio spend, leads and wins reconcile",t.spend===130000&&t.leads===48&&t.won===7&&t.mql>=t.sql&&t.sql>=t.won],
+      ["Ratios use pooled totals, not averages",t.cpl===2708.33&&t.cac===18571.43&&t.winRate===14.58&&t.roas===round2(t.revenue/130000)],
+      ["Zero denominator is unavailable",ratio(5,0)===null&&totals([]).cac===null&&totals([]).roas===null]
+    ];
+    return checks.map(([name,pass])=>({name,pass}));
+  }
+  return {campaigns,sample,dedupe,score,campaignStats,totals,queue,next,tests,ratio};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=LeadLens;
+</script>
+<script id="ui">
+(()=>{"use strict";const L=LeadLens,rows=L.dedupe(L.sample()),$=id=>document.getElementById(id);
+const money=n=>n===null?"—":new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(n),
+  pct=n=>n===null?"—":n.toFixed(2)+"%",mult=n=>n===null?"—":n.toFixed(2)+"×";
+const safe=s=>String(s).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
+const map=Object.fromEntries(L.campaigns.map(c=>[c.id,c.name]));
+for(const c of L.campaigns){let o=document.createElement("option");o.value=c.id;o.textContent=c.name;$("campaign").append(o);}
+let currentQueue=[];
+function render(){
+ const campaign=$("campaign").value,ids=campaign==="all"?L.campaigns.map(c=>c.id):[campaign],stat=L.campaignStats(rows,ids),t=L.totals(stat),scope=rows.filter(r=>ids.includes(r.campaign));
+ const blocks=[["Unique leads",t.leads,"Deduplicated historical leads"],["Qualified leads",t.mql,"Reached marketing-qualified stage"],["Won customers",t.won,pct(t.winRate)+" lead-to-win rate"],["Campaign spend",money(t.spend),"Synthetic period spend"],["ROAS",mult(t.roas),money(t.revenue)+" booked revenue"]];
+ $("metrics").innerHTML=blocks.map(x=>'<article class="metric"><div class="label">'+safe(x[0])+'</div><div class="big">'+safe(x[1])+'</div><div class="foot">'+safe(x[2])+'</div></article>').join("");
+ const max=Math.max(1,...stat.map(r=>r.roas??0));
+ $("bars").innerHTML=stat.map(r=>'<div class="barrow"><strong>'+safe(r.name)+'</strong><div class="track"><div class="fill" style="width:'+((r.roas??0)/max*100)+'%"></div></div><span class="barval">'+mult(r.roas)+'</span></div>').join("");
+ $("funnel").innerHTML=[["Leads",t.leads],["MQL",t.mql],["SQL",t.sql],["Won",t.won]].map(([k,v])=>'<div class="barrow"><strong>'+k+'</strong><div class="track"><div class="fill" style="width:'+(t.leads?v/t.leads*100:0)+'%"></div></div><span class="barval">'+v+'</span></div>').join("");
+ $("campaign-rows").innerHTML=stat.map(r=>'<tr><td><strong>'+safe(r.name)+'</strong></td>'+[money(r.spend),r.leads,r.mql,r.sql,r.won,money(r.cpl),money(r.cac),mult(r.roas)].map(v=>'<td class="num">'+safe(v)+'</td>').join("")+'</tr>').join("");
+ const best=[...stat].filter(x=>x.roas!==null).sort((a,b)=>b.roas-a.roas)[0];$("insight").textContent=best?best.name+" has the highest observed ROAS ("+mult(best.roas)+") in this scope. Inspect cohort size, acquisition cost and channel quality before changing spend. No causal attribution is established.":"No spend-based comparison is available.";
+ const minimum=+$("minimum").value;$("minimum-label").textContent=minimum;
+ currentQueue=L.queue(rows,{campaign,stage:$("stage").value,minimum,search:$("search").value});
+ const suppressed=scope.filter(r=>!r.consent).length,closed=scope.filter(r=>["WON","LOST"].includes(r.stage)&&r.consent).length;
+ $("queue-meta").textContent=currentQueue.length+" matched for review · "+suppressed+" opted out · "+closed+" closed (excluding opt-outs)";
+ $("queue-rows").innerHTML=currentQueue.length?currentQueue.map(r=>'<tr><td><button class="link" data-id="'+safe(r.id)+'">'+safe(r.account)+'</button><div class="small">'+safe(r.id)+'</div></td><td>'+safe(map[r.campaign])+'</td><td><span class="tag '+(r.stage==="SQL"?"":"neutral")+'">'+safe(r.stage)+'</span></td><td><span class="score">'+r.score.total+'</span><div class="smallbar"><i style="width:'+r.score.total+'%"></i></div></td><td>'+r.days+' days ago</td><td>'+safe(L.next(r))+'</td></tr>').join(""):'<tr><td colspan="6" class="empty">No eligible leads match the current filters.</td></tr>';
+ $("detail").hidden=true;$("export").disabled=currentQueue.length===0;
+}
+for(const id of ["campaign","stage","minimum","search"])$(id).addEventListener(id==="search"||id==="minimum"?"input":"change",render);
+$("reset").addEventListener("click",()=>{$("campaign").value="all";$("stage").value="all";$("minimum").value="60";$("search").value="";render();});
+$("queue-rows").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const r=currentQueue.find(x=>x.id===b.dataset.id);if(!r)return;const sc=r.score;$("detail").innerHTML='<h4>'+safe(r.account)+' · Score '+sc.total+'/100</h4><div class="detail-grid">'+[["Fit",sc.fit,40],["Engagement",sc.engagement,30],["Intent",sc.intent,20],["Recency",sc.recency,10]].map(([n,v,m])=>'<div><strong>'+v+'/'+m+'</strong><span>'+n+'</span></div>').join("")+'</div><p class="small">Next step: '+safe(L.next(r))+'. Confirm eligibility and permission before any contact.</p>';$("detail").hidden=false;$("detail").scrollIntoView({block:"nearest",behavior:"smooth"});});
+$("export").addEventListener("click",()=>{const fields=["id","account","campaign","stage","score","next step"],csvCell=v=>'"'+String(v).replace(/"/g,'""')+'"';
+ let lines=[fields.map(csvCell).join(",")];for(const r of currentQueue)lines.push([r.id,r.account,map[r.campaign],r.stage,r.score.total,L.next(r)].map(csvCell).join(","));
+ const u=URL.createObjectURL(new Blob([lines.join("\n")],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download="leadlens-synthetic-review.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+});
+const checks=L.tests(),passed=checks.filter(t=>t.pass).length;
+$("test-summary").textContent=passed+"/"+checks.length+" checks passed";$("test-summary").className=passed===checks.length?"pass":"fail";
+$("test-list").innerHTML=checks.map(t=>'<li class="'+(t.pass?"pass":"fail")+'">'+(t.pass?"PASS":"FAIL")+' · '+safe(t.name)+'</li>').join("");
+render();
+})();
+</script>
+</body>
+</html>
