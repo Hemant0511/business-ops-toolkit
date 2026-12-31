@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AttributionLab | Marketing Campaign ROI</title>
+<style>
+:root{--navy:#102538;--ink:#142638;--muted:#587083;--teal:#008d76;--mint:#69e6bd;--paper:#f3f7fa;--line:#dbe5eb;--white:#fff;--blue:#3778ac}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}button,select,input{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #008d76;outline-offset:3px}header{background:radial-gradient(ellipse at top right,#1b524f 0%,#102538 67%);border-bottom:5px solid #52d7b1;color:white;padding:30px max(24px,calc((100vw - 1280px)/2)) 37px}.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.mark{display:flex;align-items:center;font-size:23px;font-weight:850;letter-spacing:-.06em;gap:10px}.logo{width:38px;height:38px;background:var(--mint);border-radius:11px;display:grid;place-items:center;color:var(--navy);font-weight:900}.chip{font-size:11px;color:#b6e5d8;font-weight:800;letter-spacing:.12em;border:1px solid #5c807d;border-radius:99px;padding:8px 11px;text-transform:uppercase}h1{font-size:clamp(32px,4.5vw,52px);line-height:1.1;letter-spacing:-.055em;margin:24px 0 8px}header p{color:#c5d6e2;margin:0;max-width:790px}.wrap{max-width:1328px;margin:auto;padding:25px 24px 45px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--teal);font-weight:850}.top{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:18px}h2{font-size:25px;margin:3px 0;line-height:1.2;letter-spacing:-.045em}h3{font-size:17px;margin:0;letter-spacing:-.02em}.small{font-size:12px;color:var(--muted)}p{margin:6px 0 12px}.filters{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}label{display:block;font-size:12px;font-weight:750;color:var(--muted)}select,input[type=search],input[type=number]{display:block;padding:9px 11px;border:1px solid #b8c9d3;border-radius:8px;background:white;color:var(--ink);margin-top:5px;max-width:100%}button.btn{border:0;background:var(--navy);color:#fff;font-weight:750;padding:10px 14px;border-radius:8px}.btn.secondary{background:#e8f0f3;color:var(--ink)}.metric,.card{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 10px #12263a08}.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric{padding:16px 15px;position:relative;min-width:0}.metric .label{font-size:11px;text-transform:uppercase;letter-spacing:.055em;color:var(--muted);font-weight:800}.metric .value{font-variant-numeric:tabular-nums;font-weight:850;font-size:clamp(23px,2.8vw,35px);letter-spacing:-.055em;line-height:1.12;margin:11px 0 8px;overflow-wrap:anywhere}.metric.primary{background:var(--navy);color:white;border-color:var(--navy)}.metric.primary .label,.metric.primary .small{color:#b7d4db}.metric.primary .value{color:var(--mint)}.dot{display:inline-block;width:7px;height:7px;background:var(--teal);border-radius:50%;float:right;margin-top:5px}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-bottom:16px}.card{padding:20px;min-width:0}.guide{display:grid;gap:11px;margin:13px 0}.guide>div{border:1px solid var(--line);border-radius:9px;padding:11px;background:#f8fafc}.guide>div.current{border:2px solid var(--teal);background:#e9f7f3;padding:10px}.guide strong{display:block;font-size:13px}.bars{display:grid;gap:14px;margin:18px 0 12px}.bar{display:grid;grid-template-columns:128px minmax(60px,1fr) 90px;gap:11px;font-size:12px;align-items:center;font-weight:700}.barstack{display:grid;gap:3px}.track{height:13px;border-radius:4px;overflow:hidden;background:#e9eff4}.fill{height:100%;background:var(--teal);border-radius:4px}.fill.spend{height:100%;background:#3778ac}.bar-values{text-align:right;font-variant-numeric:tabular-nums}.legend{display:flex;gap:17px;font-size:11px;color:var(--muted);flex-wrap:wrap}.legend span:before{display:inline-block;content:"";width:9px;height:9px;border-radius:2px;background:var(--teal);margin-right:5px}.legend span:last-child:before{background:var(--blue)}.tablewrap{overflow-x:auto;margin-top:12px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;white-space:nowrap}th{background:#f0f5f8;color:#526b7b;font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:.04em;padding:10px}td{padding:11px 10px;border-bottom:1px solid #eaf0f4}tr:last-child td{border-bottom:none}.num{text-align:right;font-variant-numeric:tabular-nums}tfoot td{font-weight:800;border-top:2px solid var(--line);background:#f6f9fa}.callout{background:#e8f7f3;border-left:4px solid var(--teal);border-radius:0 9px 9px 0;padding:12px;margin-top:14px;font-size:13px}.section{margin-top:16px}.badge{background:#e4f5ee;border-radius:5px;padding:4px 7px;color:#19634d;font-size:11px;font-weight:750}.badge.other{background:#ebf0f7;color:#426078}.journey{display:flex;gap:5px;align-items:center}.step{font-size:11px;padding:4px 6px;background:#e9eff4;border-radius:6px;font-weight:750}.step.credit{background:#ccefe5;color:#125f4d}.linkbutton{border:0;padding:0;color:#126c88;text-decoration:underline;background:none;font-weight:800}.detail{border:1px solid #afd8cc;background:#eef8f4;border-radius:12px;padding:15px;margin-top:13px}.detail h4{margin:0 0 6px}.detailgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:11px}.detailgrid div{padding:10px;background:white;border-radius:8px}.detailgrid strong{display:block;font-size:19px}.detailgrid span{font-size:12px;color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:25px}.footer{color:var(--muted);font-size:12px;margin:22px 0}.footer details{border-top:1px solid var(--line);padding:13px 0}.footer summary{cursor:pointer;color:var(--ink);font-weight:750}.end{border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.pass{color:#176b55;font-weight:750}.fail{color:#9b1b22;font-weight:750}.skip{position:absolute;left:-10000px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:2}
+@media(max-width:960px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:1fr}.detailgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){header{padding:22px 16px 29px}.wrap{padding:18px 12px 30px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric:last-child{grid-column:auto}.metric{padding:13px}.card{padding:15px}.bar{grid-template-columns:98px minmax(50px,1fr) 77px;gap:6px}.filters{width:100%}.filters label{flex:1;min-width:125px}.filters select,.filters input{width:100%}.filters button{width:100%}.brand{gap:8px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header><div class="brand"><div class="mark"><span class="logo" aria-hidden="true">A</span>AttributionLab</div><span class="chip">Synthetic data · No live connections</span></div><h1>Campaign ROI &amp; Attribution Lab</h1><p>Explore how model choice redistributes observed revenue credit across marketing channels. A recruiter-facing business operations portfolio prototype by Hemant, with AI-assisted implementation.</p></header>
+<main class="wrap" id="main">
+<div class="top"><div><div class="eyebrow">01 / Campaign performance · Fictional December 2026 cohort</div><h2>Revenue credit command centre</h2><div class="small">Change the attribution model and campaign scope; all top-level scorecards reconcile.</div></div><div class="filters"><label>Attribution model<select id="model"><option value="first">First touch</option><option value="last" selected>Last touch</option><option value="linear">Linear</option></select></label><label>Campaign scope<select id="scope"><option value="all">All campaigns</option></select></label><label>Hypothetical gross-profit LTV (₹)<input id="ltv" type="number" min="0" step="any" value="50000" inputmode="decimal" aria-describedby="ltv-hint"></label><button class="btn secondary" id="reset" type="button">Reset</button></div></div>
+<p id="ltv-hint" class="small" role="status">LTV is an adjustable gross-profit lifetime value scenario input, not actual customer data.</p><section class="metrics" id="scorecards" aria-label="Selected campaign metrics" aria-live="polite"></section>
+<div class="grid"><section class="card"><div class="eyebrow">Model-sensitive comparison</div><h3>Attributed revenue vs. spent budget</h3><p class="small">All values in INR; common scale across the selected campaigns. Revenue credit is not incremental lift.</p><div class="bars" id="bars" aria-label="Attributed revenue and campaign spend"></div><div class="legend"><span>Attributed revenue</span><span>Campaign spend</span></div><div class="callout" id="insight" role="status"></div></section>
+<section class="card"><div class="eyebrow">Interpretation guide</div><h3>Three ways to assign credit</h3><div class="guide" id="model-guide"><div data-model="first"><strong>01 · First touch</strong><span class="small">100% goes to the initial observed touchpoint.</span></div><div data-model="last"><strong>02 · Last touch</strong><span class="small">100% goes to the final observed touchpoint.</span></div><div data-model="linear"><strong>03 · Linear</strong><span class="small">Each observed touchpoint gets an equal share, including repeated touches.</span></div></div><p class="small">Attribution is an accounting rule, not evidence that the channel caused a sale. Changing the model moves credit; it does not create revenue.</p></section></div>
+<section class="card"><div class="eyebrow">02 / Channel economics</div><h3>Campaign reconciliation</h3><p class="small">Unique touched journeys overlap between channels; credited wins and revenue are additive. Totals deduplicate journeys and use pooled denominators.</p><div class="tablewrap"><table><thead><tr><th scope="col">Campaign</th><th scope="col" class="num">Spend</th><th scope="col" class="num">Touched</th><th scope="col" class="num">Touch win rate</th><th scope="col" class="num">Credited wins</th><th scope="col" class="num">Credit revenue</th><th scope="col" class="num">ROAS</th><th scope="col" class="num">Spend / credit win</th><th scope="col" class="num">LTV:CAC (scenario)</th></tr></thead><tbody id="campaign-rows"></tbody><tfoot id="campaign-total"></tfoot></table></div></section>
+<section class="card section"><div class="eyebrow">03 / Evidence drill-down</div><h3>Customer journey ledger</h3><p class="small">Every identifier and journey is fictional. Journey filters affect this ledger only, not the KPI scope. Teal highlights credited touchpoints in won journeys.</p><div class="filters"><label>Outcome<select id="outcome"><option value="all">All outcomes</option><option value="won">Won</option><option value="lost">Lost</option><option value="open">Open</option></select></label><label>Journey search<input id="search" type="search" placeholder="e.g. J-008"></label></div><div id="ledger-status" class="small" role="status" style="margin-top:11px"></div><div class="tablewrap"><table><thead><tr><th scope="col">Journey</th><th scope="col">Ordered touchpoints</th><th scope="col">Outcome</th><th scope="col" class="num">Booked revenue</th><th scope="col" class="num">Scope credit</th></tr></thead><tbody id="ledger-rows"></tbody></table></div><div id="detail" class="detail" hidden aria-live="polite"></div></section>
+<div class="footer"><details open><summary>Method, definitions &amp; limitations</summary><p><b>Campaign spend:</b> fixed illustrative cost for the selected campaign(s), including cost assigned to open and lost journeys. <b>Credited wins:</b> a won journey contributes a unit of credit, split by model. <b>Attributed revenue:</b> won booked revenue times model weight. <b>ROAS:</b> attributed revenue / spend (not profit). <b>Spend per credited win:</b> campaign spend / fractional credited wins, a modeled CAC proxy rather than independently measured acquired customers. <b>Hypothetical gross-profit LTV:</b> user-adjustable scenario gross profit over each acquired customer’s lifetime; it is not observed or forecasted customer data. <b>LTV:CAC:</b> hypothetical LTV / spend per credited win, using pooled selected campaign spend and fractional credited wins for the scope total. This modeled marketing-only denominator is not the full blended sales-and-marketing CAC. Unavailable for invalid LTV, zero credited wins, or zero CAC. The total is not the average channel ratio. <b>Touch win rate:</b> distinct won journeys touched by selected campaign(s) divided by distinct journeys touched (won, lost, open); the open cohort makes this a snapshot, not a mature conversion probability. Multi-campaign counts overlap; total touched is deduplicated. Unavailable ratios display —. Display rounding may create minor row-sum differences.</p><p>All inputs are deterministic synthetic data. No real ad-platform or CRM integration. No causal uplift, margin, profit, funnel impact, or advertising performance claim can be inferred. No cookies, data collection, or network requests.</p></details><details><summary>Developer verification · <span id="test-summary">Checking</span></summary><p>Engine assertions execute locally and can be reproduced in Node by extracting the engine script; the source is one dependency-free HTML file.</p><ol id="test-list"></ol></details><div class="end"><span>AttributionLab / Hemant · AI-assisted portfolio prototype</span><span>Transparent allocation only · All data fictional</span></div></div>
+</main>
+<script id="engine">
+const AttributionLab = (() => {
+"use strict";
+const campaigns = [
+ {id:"social", name:"LinkedIn ABM", short:"LinkedIn", spend:48000},
+ {id:"webinar",name:"Product Webinar",short:"Webinar",spend:36000},
+ {id:"partner",name:"Partner Referral",short:"Referral",spend:18000},
+ {id:"search",name:"Paid Search",short:"Search",spend:28000}
+];
+const byId = Object.fromEntries(campaigns.map(c=>[c.id,c]));
+const modelNames={first:"First touch",last:"Last touch",linear:"Linear"};
+// Fixed fictional cohort: each journey is unique; outcomes and touch order are intentionally diverse.
+const journeys = [
+ [["social","webinar","partner"],"won",62000],[["search","webinar","social"],"won",48000],[["partner","partner"],"won",74000],[["social","social","search"],"won",39000],
+ [["search"],"won",45000],[["webinar","partner"],"won",57000],[["partner","social","webinar","search"],"won",83000],[["social","webinar"],"won",51000],
+ [["webinar","webinar","partner"],"won",69000],[["search","social"],"won",32000],[["partner","webinar"],"won",41000],[["webinar"],"won",40000],
+ [["search","social"],"open",0],[["social","webinar"],"lost",0],[["partner","search"],"open",0],[["social"],"open",0],
+ [["search","webinar"],"lost",0],[["partner"],"lost",0],[["webinar","social","partner"],"open",0],[["search","search"],"open",0],
+ [["social","partner"],"open",0],[["webinar"],"lost",0],[["partner","search","social"],"lost",0],[["search"],"open",0],
+ [["social"],"lost",0],[["webinar","partner"],"open",0],[["search","social","webinar"],"lost",0],[["partner","partner","search"],"open",0],
+ [["webinar","social"],"open",0],[["search","partner"],"lost",0],[["social","webinar","search"],"open",0],[["social","partner"],"lost",0]
+].map(([touches,outcome,revenue],i)=>({id:"J-"+String(i+1).padStart(3,"0"),touches,outcome,revenue}));
+const sum=(xs,fn=x=>x)=>xs.reduce((a,x)=>a+fn(x),0);
+const ratio=(n,d)=>d>0?n/d:null;
+function ltvCac(ltv,cac){if(typeof ltv!=="number"||!Number.isFinite(ltv)||ltv<0||typeof cac!=="number"||!Number.isFinite(cac)||cac<=0)return null;const result=ltv/cac;return Number.isFinite(result)?result:null;}
+function weights(touches,model){
+ if(!Object.hasOwn(modelNames,model)) throw Error("Unknown model");
+ const w=Object.fromEntries(campaigns.map(c=>[c.id,0]));
+ if(!Array.isArray(touches)||!touches.length) throw Error("Journey needs at least one touchpoint");
+ if(touches.some(id=>!Object.hasOwn(byId,id)))throw Error("Unknown campaign");
+ if(model==="first")w[touches[0]]=1;
+ else if(model==="last")w[touches[touches.length-1]]=1;
+ else for(const id of touches)w[id]+=1/touches.length;
+ return w;
+}
+function credit(j,model){
+ if(!["won","lost","open"].includes(j.outcome))throw Error("Invalid outcome");
+ if(!Number.isFinite(j.revenue)||j.revenue<0||(j.outcome!=="won"&&j.revenue!==0))throw Error("Invalid booked revenue");
+ const w=weights(j.touches,model), winning=j.outcome==="won";
+ return Object.fromEntries(campaigns.map(c=>[c.id,{win:winning?w[c.id]:0,revenue:winning?w[c.id]*j.revenue:0}]));
+}
+function idsFor(scope){if(scope==="all")return campaigns.map(c=>c.id);if(!Object.hasOwn(byId,scope))throw Error("Unknown scope");return [scope]}
+function summarize(model,scope="all",data=journeys,media=campaigns){
+ if(!Object.hasOwn(modelNames,model))throw Error("Unknown model");
+ if(new Set(data.map(j=>j.id)).size!==data.length)throw Error("Duplicate journey ID");
+ const ids=idsFor(scope);
+ const included=media.filter(c=>ids.includes(c.id));
+ if(included.length!==ids.length||new Set(included.map(c=>c.id)).size!==included.length||included.some(c=>!Number.isFinite(c.spend)||c.spend<0))throw Error("Invalid spend");
+ const allocated=data.map(j=>({j,c:credit(j,model)}));
+ const build=(group,keys)=>{
+  const observed=allocated.filter(x=>x.j.touches.some(t=>keys.includes(t)));
+  const spend=sum(group,c=>c.spend);
+  const wins=sum(allocated,x=>sum(keys,k=>x.c[k].win));
+  const revenue=sum(allocated,x=>sum(keys,k=>x.c[k].revenue));
+  const touched=observed.length, touchWins=observed.filter(x=>x.j.outcome==="won").length;
+  return {spend,wins,revenue,touched,touchWins,touchRate:ratio(touchWins,touched),roas:ratio(revenue,spend),cac:ratio(spend,wins)};
+ };
+ return {rows:included.map(c=>({...c,...build([c],[c.id])})),total:build(included,ids)};
+}
+function ledger(scope,outcome="all",search="",data=journeys){
+ const ids=idsFor(scope),q=String(search).trim().toLowerCase();
+ return data.filter(j=>j.touches.some(t=>ids.includes(t))&&(outcome==="all"||j.outcome===outcome)&&(!q||j.id.toLowerCase().includes(q)));
+}
+function tests(){
+ const approx=(x,y)=>Math.abs(x-y)<1e-7;
+ const results=[];
+ const add=(name,check)=>{try{results.push({name,pass:!!check()})}catch(e){results.push({name,pass:false})}};
+ const j=journeys[3];
+ add("First touch assigns one unit to first observed channel",()=>weights(j.touches,"first").social===1&&weights(j.touches,"first").search===0);
+ add("Last touch assigns one unit to final observed channel",()=>weights(j.touches,"last").search===1&&weights(j.touches,"last").social===0);
+ add("Linear respects repeated touches and conserves one unit",()=>approx(weights(j.touches,"linear").social,2/3)&&approx(sum(Object.values(weights(j.touches,"linear"))),1));
+ add("Open and lost journeys receive no attributed revenue or wins",()=>journeys.filter(x=>x.outcome!=="won").every(x=>Object.values(credit(x,"linear")).every(v=>v.revenue===0&&v.win===0)));
+ add("Each model reconciles total booked revenue and won count",()=>Object.keys(modelNames).every(m=>{const t=summarize(m).total;return approx(t.revenue,sum(journeys,x=>x.revenue))&&approx(t.wins,journeys.filter(x=>x.outcome==="won").length)}));
+ add("Campaign totals reconcile spend, revenue and credited wins",()=>Object.keys(modelNames).every(m=>{const x=summarize(m);return ["spend","wins","revenue"].every(k=>approx(sum(x.rows,r=>r[k]),x.total[k]))}));
+ add("Pooled touch rate deduplicates overlapping channel journeys",()=>{const x=summarize("linear");return x.total.touched===32&&sum(x.rows,r=>r.touched)>32&&approx(x.total.touchRate,12/32)});
+ add("Campaign scope matches row and preserves only its fixed spend",()=>{const s=summarize("linear","social");const r=summarize("linear").rows.find(x=>x.id==="social");return s.rows.length===1&&s.total.spend===48000&&approx(s.total.revenue,r.revenue)&&approx(s.total.wins,r.wins)&&s.total.touched===r.touched});
+ add("CAC and ROAS use pooled totals, not average channel ratios",()=>{const x=summarize("last");return approx(x.total.cac,x.total.spend/x.total.wins)&&approx(x.total.roas,x.total.revenue/x.total.spend)&&!approx(x.total.roas,sum(x.rows,r=>r.roas)/x.rows.length)});
+ add("Zero spend and empty cohort ratios remain unavailable",()=>{const x=summarize("last","all",[],campaigns.map(c=>({...c,spend:0}))).total;return x.roas===null&&x.cac===null&&x.touchRate===null&&x.revenue===0});
+ add("Ledger filters combine scope, outcome and ID without duplicate journeys",()=>ledger("social","won","J-004").length===1&&ledger("search","lost","J-004").length===0&&ledger("all","won").length===12);
+ add("Credit weights reject empty/unknown touchpaths and invalid models",()=>[()=>weights([],"linear"),()=>weights(["bad"],"first"),()=>weights(["social"],"unknown")].every(fn=>{try{fn();return false}catch{return true}}));
+ add("Duplicate journey IDs and invalid revenue are rejected",()=>[()=>summarize("first","all",[journeys[0],journeys[0]]),()=>credit({...journeys[0],outcome:"lost"},"first")].every(fn=>{try{fn();return false}catch{return true}}));
+ add("Alternate attribution changes channel allocation but not overall revenue",()=>{const a=summarize("first"),b=summarize("last");return !approx(a.rows[0].revenue,b.rows[0].revenue)&&approx(a.total.revenue,b.total.revenue)});
+ add("LTV:CAC scope ratio uses pooled spend per credited win, not average channel ratios",()=>{const x=summarize("linear");return approx(ltvCac(50000,x.total.cac),50000/(130000/12))&&!approx(ltvCac(50000,x.total.cac),sum(x.rows,r=>ltvCac(50000,r.cac))/x.rows.length)});
+ add("LTV:CAC is unavailable for zero-win, zero-cost or nonexistent credit CAC",()=>{const empty=summarize("linear","all",[]).total,free=summarize("linear","all",journeys,campaigns.map(c=>({...c,spend:0}))).total;return empty.cac===null&&free.cac===0&&ltvCac(50000,empty.cac)===null&&ltvCac(50000,free.cac)===null});
+ add("LTV:CAC rejects blank, negative, nonnumeric and nonfinite scenario inputs",()=>[null,"", "50000",-1,NaN,Infinity].every(v=>ltvCac(v,10000)===null));
+ add("A valid zero LTV yields zero ratio; overflowing results are unavailable",()=>ltvCac(0,10000)===0&&ltvCac(Number.MAX_VALUE,Number.MIN_VALUE)===null);
+ return results;
+}
+return {campaigns,byId,journeys,modelNames,weights,credit,summarize,ledger,tests,idsFor,ltvCac};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=AttributionLab;
+</script>
+<script id="ui">
+(()=>{
+"use strict";
+const A=AttributionLab, $=id=>document.getElementById(id), currency=n=>n===null?"—":new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(n), number=n=>n===null?"—":n.toLocaleString("en-IN",{maximumFractionDigits:2}), pct=n=>n===null?"—":(n*100).toFixed(1)+"%", roas=n=>n===null?"—":n.toFixed(2)+"×", escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("scope").insertAdjacentHTML("beforeend",A.campaigns.map(c=>'<option value="'+c.id+'">'+c.name+'</option>').join(""));
+let selected=null;
+function scenario(){const raw=String($("ltv").value).trim(),n=Number(raw);return raw!==""&&Number.isFinite(n)&&n>=0?n:null;}
+const state=()=>({model:$("model").value,scope:$("scope").value,outcome:$("outcome").value,search:$("search").value,ltv:scenario()});
+const cell=(n,fn)=>'<td class="num">'+fn(n)+'</td>';
+function metric(label,value,foot,primary=false){return '<article class="metric'+(primary?' primary':'')+'"><div class="label">'+label+'<span aria-hidden="true" class="dot"></span></div><div class="value">'+value+'</div><div class="small">'+foot+'</div></article>'}
+function campaignRow(name,r,ltv,tag="td"){return '<tr><'+tag+(tag==="th"?' scope="row"':'')+'>'+name+'</'+tag+'>'+cell(r.spend,currency)+cell(r.touched,number)+cell(r.touchRate,pct)+cell(r.wins,number)+cell(r.revenue,currency)+cell(r.roas,roas)+cell(r.cac,currency)+cell(A.ltvCac(ltv,r.cac),roas)+'</tr>'}
+function renderPerformance(){
+ const {model,scope,ltv}=state(), {total:t,rows}=A.summarize(model,scope);
+ $("ltv-hint").textContent=ltv===null?"Enter a finite, non-negative hypothetical gross-profit LTV. LTV:CAC is unavailable until the input is valid.":"Scenario input: "+currency(ltv)+" hypothetical lifetime gross profit per acquired customer. Not observed customer data.";
+ $("ltv").setAttribute("aria-invalid",String(ltv===null));
+ $("scorecards").innerHTML=[
+  metric("Campaign spend",currency(t.spend),"Fixed cohort campaign cost"),
+  metric("Attributed revenue",currency(t.revenue),"Won revenue allocated by model",true),
+  metric("Credited wins",number(t.wins),"Fractional acquisition credit"),
+  metric("ROAS",roas(t.roas),"Attributed revenue ÷ spend"),
+  metric("Spend per credit win",currency(t.cac),"Modeled CAC proxy"),
+  metric("LTV:CAC scenario",roas(A.ltvCac(ltv,t.cac)),"Hypothetical LTV ÷ modeled CAC")
+ ].join("");
+ const max=Math.max(1,...rows.flatMap(r=>[r.revenue,r.spend]));
+ $("bars").innerHTML=rows.map(r=>'<div class="bar"><span>'+r.name+'</span><div class="barstack" aria-hidden="true"><div class="track"><div class="fill" style="width:'+(100*r.revenue/max).toFixed(3)+'%"></div></div><div class="track"><div class="fill spend" style="width:'+(100*r.spend/max).toFixed(3)+'%"></div></div></div><div class="bar-values"><div aria-label="Attributed revenue '+currency(r.revenue)+'">'+currency(r.revenue)+'</div><div style="color:#3778ac" aria-label="Spend '+currency(r.spend)+'">'+currency(r.spend)+'</div></div></div>').join("");
+ const best=rows.filter(r=>r.roas!==null).slice().sort((a,b)=>b.roas-a.roas||a.name.localeCompare(b.name))[0];
+ $("insight").textContent=(best?best.name+" has the highest observed ROAS in this scope ("+roas(best.roas)+"). ":"No observed spend-to-revenue ratio is available. ")+"Model: "+A.modelNames[model]+". "+number(t.touchWins)+" of "+number(t.touched)+" distinct touched journeys won ("+pct(t.touchRate)+"). Compare models before interpreting channel credit.";
+ document.querySelectorAll("#model-guide [data-model]").forEach(el=>{const active=el.dataset.model===model;el.classList.toggle("current",active);if(active)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current")});
+ $("campaign-rows").innerHTML=rows.map(r=>campaignRow(r.name,r,ltv)).join("");
+ $("campaign-total").innerHTML=campaignRow("Selected scope total",t,ltv,"th");
+}
+function renderLedger(){
+ const {model,scope,outcome,search}=state(), ids=A.idsFor(scope), list=A.ledger(scope,outcome,search);
+ $("ledger-status").textContent=list.length+" of "+A.ledger(scope).length+" journeys touched by selected campaign scope.";
+ $("ledger-rows").innerHTML=list.map(j=>{
+  const cr=A.credit(j,model), total=ids.reduce((s,k)=>s+cr[k].revenue,0);
+  const touches=j.touches.map((k,i)=>{const marked=j.outcome==="won"&&(model==="linear"||(model==="first"&&i===0)||(model==="last"&&i===j.touches.length-1));return '<span class="step'+(marked?' credit':'')+'"'+(marked?' title="Credited touchpoint"':'')+'>'+A.byId[k].short+'</span>'}).join('<span aria-hidden="true">→</span>');
+  return '<tr><td><button type="button" class="linkbutton" data-journey="'+j.id+'" aria-label="Inspect journey '+j.id+'">'+j.id+'</button></td><td><div class="journey">'+touches+'</div></td><td><span class="badge'+(j.outcome!=="won"?' other':'')+'">'+j.outcome.toUpperCase()+'</span></td>'+cell(j.revenue,currency)+cell(total,currency)+'</tr>';
+ }).join("")||'<tr><td class="empty" colspan="5">No journeys match these filters.</td></tr>';
+ if(!list.some(j=>j.id===selected))selected=null;
+ renderDetail();
+}
+function renderDetail(){
+ const box=$("detail"), j=A.journeys.find(x=>x.id===selected);
+ if(!j){box.hidden=true;box.textContent="";return}
+ const {model}=state(), cr=A.credit(j,model), w=A.weights(j.touches,model);
+ box.hidden=false;
+ box.innerHTML='<h4>'+j.id+' · '+A.modelNames[model]+' allocation</h4><div class="small">'+j.touches.map(x=>A.byId[x].name).join(' → ')+' · '+j.outcome.toUpperCase()+' · '+currency(j.revenue)+' booked</div><div class="detailgrid">'+A.campaigns.map(c=>'<div><span>'+c.name+'</span><strong>'+pct(j.outcome==="won"?w[c.id]:0)+'</strong><span>'+currency(cr[c.id].revenue)+' credited</span></div>').join("")+'</div><p class="small">Allocation is across all channels, even when a single campaign is selected. Open/lost journeys receive no won credit.</p>';
+}
+function render(){renderPerformance();renderLedger()}
+$("model").addEventListener("change",render);$("scope").addEventListener("change",render);$("ltv").addEventListener("input",renderPerformance);
+$("outcome").addEventListener("change",renderLedger);$("search").addEventListener("input",renderLedger);
+$("reset").addEventListener("click",()=>{$("model").value="last";$("scope").value="all";$("outcome").value="all";$("search").value="";$("ltv").value="50000";selected=null;render()});
+$("ledger-rows").addEventListener("click",e=>{const b=e.target.closest("button[data-journey]");if(!b)return;selected=b.dataset.journey;renderDetail()});
+const checks=A.tests(),passed=checks.filter(x=>x.pass).length;
+$("test-summary").textContent=passed+"/"+checks.length+" engine checks passed";
+$("test-list").innerHTML=checks.map(t=>'<li><span class="'+(t.pass?'pass':'fail')+'">'+(t.pass?'PASS':'FAIL')+'</span> '+escape(t.name)+'</li>').join("");
+render();
+})();
+</script>
+</body>
+</html>

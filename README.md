@@ -1,6 +1,41 @@
-# Business Operations Toolkit
+# Business Operations & Growth Portfolio
 
-Four small, independent Python prototypes for common sales and operations workflows. Designed around business requirements from insurance, B2B sales, and distribution. All examples are synthetic. No client names, data, or production source code are included.
+**Hemant | Growth marketing • Revenue operations • Insurance & customer lifecycle**
+
+This portfolio explores practical business workflows through interactive, AI-assisted learning prototypes and an anonymized real-world case study. The examples demonstrate business problem framing, metric design, data quality, human-reviewed automation and validation. No employer names, customer records, production source code or credentials are included.
+
+## Featured business impact
+
+[![Vehicle dealership digital transformation: six years of records and a reported ₹27,000 additional insurance commission in one month](dealership-renewal-case-study.png)](dealership-renewal-case-study.md)
+
+**[Vehicle dealership digital transformation →](dealership-renewal-case-study.md)**
+
+An independent vehicle dealer: website, Google Business Profile, Google Ads, historical customer-data consolidation, and insurance renewal follow-up via WhatsApp, SMS and company calls. Approximately ₹27,000 additional insurance sales commission in one month was reported by the project owner. It is a reported, unaudited outcome, not a guaranteed recurring figure or causal estimate. The diagram is illustrative.
+
+## Interactive marketing portfolio
+
+These four standalone dashboards use **entirely fictional data**. Download the linked HTML file using GitHub's Download raw file control and open it in a modern browser. No installation, account, cloud service, live API, CRM or email integration is required.
+
+| Project | Business question | What to explore |
+| --- | --- | --- |
+| [LeadLens · Lead intelligence & campaign performance](marketing-intelligence.html) | Which campaign and lead segments need attention? | Lead scoring, deduplicated funnels, CPL, CAC, ROAS, opt-out suppression, score explanations and review queue |
+| [Campaign ROI & attribution lab](marketing-attribution-lab.html) | How does attribution model choice change channel credit? | First-touch, last-touch and linear attribution; transparent revenue allocation, ROAS, modeled CAC and adjustable hypothetical LTV:CAC scenario |
+| [B2B outbound campaign automation](b2b-outbound-automation.html) | How can teams prioritize follow-up without spamming contacts? | Account segmentation, synthetic outreach cadence, suppression rules, human review and draft-only actions |
+| [Retention & renewal analytics](retention-renewal-analytics.html) | Which renewal cohorts need attention and why? | Renewal rates, cohort segmentation, projected opportunities and a follow-up queue; no real policies or payment actions |
+
+### Verification
+
+Run the dependency-free engine regression suite with Node.js from the repository root:
+
+```sh
+node test_marketing_demos.js
+```
+
+The test runner executes each demo's embedded synthetic-data engine tests and compiles its UI JavaScript. It does not prove browser layout, production security, live integration, or actual business outcomes. Review the interactive dashboards in a browser before relying on any presentation.
+
+## Python business operations toolkit
+
+Four independent Python prototypes with synthetic examples, designed around common insurance, B2B sales and distribution requirements.
 
 | Module | What it demonstrates |
 | --- | --- |

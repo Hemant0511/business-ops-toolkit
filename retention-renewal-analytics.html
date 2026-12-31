@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RenewalLens | Retention &amp; Renewal Analytics</title>
+<style>
+:root{--navy:#102538;--ink:#142638;--muted:#587083;--accent:#008d76;--bright:#30dfb6;--light:#e4f7f3;--paper:#f4f7fa;--line:#dbe5eb;--white:#fff;--amber:#b56e20;--blue:#3379b5;--red:#ab4d51}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}header{background:linear-gradient(120deg,#102538,#174259);color:white;padding:30px max(24px,calc((100vw - 1280px)/2));border-bottom:5px solid var(--bright)}.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand-mark{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:850;letter-spacing:-.05em}.logo{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--bright);color:#102538;font-weight:900}.chip{font-size:10px;text-transform:uppercase;letter-spacing:.12em;border:1px solid #7192a4;color:#d1e5e8;font-weight:800;padding:8px 12px;border-radius:99px}h1{font-size:clamp(30px,4vw,46px);line-height:1.12;margin:28px 0 9px;letter-spacing:-.045em}header p{max-width:825px;color:#d6e6ee;margin:0}.wrap{margin:auto;max-width:1328px;padding:26px 24px 40px}.small{font-size:12px;color:var(--muted)}.eyebrow{font-size:11px;font-weight:850;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}.topbar{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:15px}h2{font-size:24px;line-height:1.2;letter-spacing:-.04em;margin:5px 0}h3{font-size:17px;line-height:1.3;letter-spacing:-.02em;margin:0 0 7px}.filterbar{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:12px;align-items:end;background:white;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:18px}label{font-size:12px;font-weight:780;color:var(--muted);display:block}select,input[type=date]{display:block;border:1px solid #b7c9d4;border-radius:8px;padding:9px 10px;background:white;color:var(--ink);margin-top:5px;min-width:0;width:100%}button{border:0;padding:10px 14px;border-radius:8px;font-weight:750;background:var(--navy);color:white}button:hover{background:#274b60}.ghost{background:#e8f0f3;color:var(--ink)}.ghost:hover{background:#d9e7ee}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:18px}.metric,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 9px #18395306}.metric{position:relative;min-width:0;padding:17px 16px}.metric:before{content:"";position:absolute;top:17px;right:16px;width:8px;height:8px;background:var(--accent);border-radius:50%}.metric .label{font-size:11px;color:var(--muted);font-weight:820;text-transform:uppercase;letter-spacing:.07em;max-width:94%}.big{font-variant-numeric:tabular-nums;font-size:clamp(24px,3vw,35px);font-weight:850;line-height:1.1;letter-spacing:-.055em;margin:9px 0 7px;overflow-wrap:anywhere}.metric .foot{font-size:12px;color:var(--muted)}.metric.feature{color:white;background:linear-gradient(120deg,#102538,#175561);border-color:#17455a}.metric.feature .label,.metric.feature .foot{color:#d2e5eb}.metric.feature:before{background:var(--bright)}.row{display:grid;grid-template-columns:1.25fr 1fr;gap:17px;margin-bottom:17px}.card{padding:20px;min-width:0}.chart{display:grid;gap:17px;margin-top:19px}.bar-row{display:grid;grid-template-columns: minmax(80px,130px) 1fr 76px;gap:10px;align-items:center;font-size:12px}.track{height:16px;border-radius:5px;background:#eaf0f3;display:flex;overflow:hidden}.segment{height:100%;min-width:0}.renewed{background:var(--accent)}.open{background:var(--blue)}.lapsed{background:var(--amber)}.lost{background:var(--red)}.barval{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:15px}.key{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.decision{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.decision div{padding:13px;background:#f0f5f7;border:1px solid #e3ebf0;border-radius:10px}.decision strong{font-size:24px;display:block;letter-spacing:-.04em}.decision span{font-size:11px;color:var(--muted)}.callout{border-left:4px solid var(--accent);background:#ecf8f5;border-radius:0 8px 8px 0;font-size:13px;padding:13px;margin:16px 0 0}.table-wrap{overflow-x:auto;margin-top:15px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left;font-size:13px}th{padding:10px 11px;font-size:11px;text-transform:uppercase;letter-spacing:.04em;background:#eef4f7;color:var(--muted)}td{padding:10px 11px;border-bottom:1px solid #ecf1f4;vertical-align:middle}tr:last-child td{border-bottom:0}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.tag{padding:4px 8px;border-radius:6px;font-size:11px;font-weight:800;background:#e3f4ef;color:#176c5d}.tag.warn{background:#fff0d9;color:#895116}.tag.neutral{background:#e3eff8;color:#235b89}.queue{margin-top:17px}.queuehead{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.table-wrap:focus-visible{outline:3px solid var(--accent)}.footnotes{margin-top:22px;font-size:12px;color:var(--muted)}details{padding:13px 0;border-top:1px solid var(--line)}summary{font-weight:780;color:var(--ink);font-size:14px;cursor:pointer}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:14px}.empty{color:var(--muted);text-align:center;padding:18px}.pass{color:#187361;font-weight:750}.fail,.error{color:#a42b37;font-weight:750}.skip{position:absolute;left:-99999px}.skip:focus{left:10px;top:10px;background:white;padding:12px;z-index:2}
+@media(max-width:900px){.row{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.filterbar{grid-template-columns:1fr 1fr}.filterbar button{grid-column:1/-1}.bar-row{grid-template-columns:110px 1fr 65px}}@media(max-width:540px){header{padding:22px 17px}.wrap{padding:17px 12px 30px}.filterbar{padding:12px;grid-template-columns:1fr}.metric{padding:13px 12px}.metrics{gap:8px}.card{padding:15px}.big{font-size:25px}.filterbar button,.queuehead button{width:100%}.bar-row{grid-template-columns:88px 1fr 55px;gap:7px}.decision div{padding:9px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header><div class="brand"><span class="brand-mark"><span class="logo" aria-hidden="true">R</span>RenewalLens</span><span class="chip">Synthetic demo · No live connections</span></div><h1>Retention &amp; Renewal Analytics</h1><p>From renewal cohorts to a prioritised review queue: an interactive, decision-support portfolio prototype by Hemant, with AI-assisted implementation.</p></header>
+<main class="wrap" id="main">
+<div class="topbar"><div><div class="eyebrow">01 / Portfolio health · snapshot 31 December 2026</div><h2>Renewal performance command centre</h2><div class="small">Interactive synthetic records for two-wheelers, auto-rickshaws and EVs. No real dealership data or results.</div></div><span class="chip" style="border-color:#c1d2da;color:#40596b">Local-only analytics</span></div>
+<section class="filterbar" aria-label="Dashboard filters"><label>Customer acquisition cohort<select id="cohort"><option value="all">All cohorts</option><option>2021–22</option><option>2023–24</option><option>2025–26</option></select></label><label>Vehicle type<select id="vehicle"><option value="all">All vehicle types</option><option>Two-wheeler</option><option>Auto-rickshaw</option><option>Electric two-wheeler</option></select></label><label>Renewal due from<input type="date" id="start" value="2026-10-01" min="2026-10-01" max="2027-01-31"></label><label>Renewal due through<input type="date" id="end" value="2027-01-31" min="2026-10-01" max="2027-01-31"></label><button type="button" id="reset" class="ghost">Reset</button></section>
+<p id="filter-status" role="status" class="small"></p>
+<section class="metrics" aria-label="Renewal key performance metrics" id="metrics"></section>
+<div class="row">
+<section class="card"><h3>Renewal cohorts: due-to-date outcomes</h3><p class="small">Stacked counts by acquisition cohort; each bar is relative to the largest due cohort in the selection. Future deadlines are excluded.</p><div id="chart" class="chart" aria-label="Outcomes by cohort"></div><div class="legend"><span><i class="key renewed"></i>Renewed</span><span><i class="key open"></i>Open, due</span><span><i class="key lapsed"></i>Follow-up window elapsed</span><span><i class="key lost"></i>Lost</span></div></section>
+<section class="card"><h3>Opportunity and suppression</h3><p class="small">Selected records with a fixed 30-day review horizon after the snapshot and a 30-day overdue review lookback.</p><div id="decision" class="decision"></div><div id="insight" class="callout" role="status"></div></section>
+</div>
+<section class="card"><h3>Vehicle portfolio economics</h3><p class="small">Weighted renewal rate = renewed due records ÷ all due records. Potential commission is an illustrative gross amount only if all eligible reviews convert.</p><div class="table-wrap" tabindex="0" aria-label="Vehicle breakdown table"><table><thead><tr><th>Vehicle type</th><th class="num">Due</th><th class="num">Renewed</th><th class="num">Renewal rate</th><th class="num">Open due</th><th class="num">Future</th><th class="num">Eligible review</th><th class="num">Hypothetical potential</th></tr></thead><tbody id="vehicle-rows"></tbody></table></div></section>
+<section class="card queue"><div class="queuehead"><div><div class="eyebrow">02 / Human review</div><h3>Renewal follow-up review queue</h3><p class="small">Eligible open records only; ranked by nearest due date (overdue first). No messages or calls are made.</p></div><button id="export" type="button">Export review CSV</button></div><p class="small" id="queue-meta" role="status"></p><div class="table-wrap" tabindex="0" aria-label="Review queue table"><table><thead><tr><th>Fictional record</th><th>Vehicle / cohort</th><th>Renewal due</th><th>Days to due</th><th>Review priority</th><th class="num">Hyp. commission</th><th>Next step (review only)</th></tr></thead><tbody id="queue"></tbody></table></div></section>
+<div class="footnotes">
+<details open><summary>Method · definitions, assumptions and safeguards</summary><p>All customer IDs, vehicle cohorts, outcomes, consent flags and commission amounts are deterministic fictional examples. Each row represents one distinct renewal opportunity. The date window is inclusive and refers to scheduled renewal dates; the fixed snapshot is 31 December 2026. Due = records whose renewal date is on or before the snapshot, within the selected window. Renewed = due records flagged renewed in the synthetic dataset. Future open records are not counted in either renewal numerator or denominator. This count-based renewal rate is not statutory persistency, coverage, or policy status verification. Open = unresolved at snapshot; “follow-up window elapsed” (called lapsed in the engine) is a fictional workflow outcome only, not a determination that coverage has lapsed. Lost = fictional customer declined outcome. The eligible review queue contains open records with explicit recorded permission (synthetic flag) within ±30 calendar days of the snapshot; unresolved permission and all closed outcomes are excluded. Before any real action, a human must verify identity, renewal requirements, permission, authorised channel and insurance arrangements. No production code or integration is included.</p><p>Hypothetical eligible potential = sum of fictional gross commission per eligible open record (not premium, profit, forecast or observed earnings), assuming every eligible review converts. Reported real-world results are not used in this prototype. A zero denominator returns an unavailable value (—). Neither the app nor export sends messages, accesses customer data, makes coverage decisions or collects real contacts.</p></details>
+<details><summary>Developer verification · <span id="test-summary">Checking</span></summary><p>Embedded engine assertions execute on each page load and can run in Node by extracting the script with id <code>engine</code>. The interface has no external libraries or calls.</p><ul id="test-list"></ul></details>
+<div class="footer"><span>RenewalLens · Hemant · AI-assisted portfolio prototype</span><span>Human review only · Synthetic data · No production integrations</span></div>
+</div>
+</main>
+<script id="engine">
+/* Dependency-free data engine, exportable to CommonJS. */
+const RenewalLens = (() => {
+  "use strict";
+  const snapshot="2026-12-31", minDate="2026-10-01",maxDate="2027-01-31";
+  const cohorts=["2021–22","2023–24","2025–26"];
+  const vehicles=["Two-wheeler","Auto-rickshaw","Electric two-wheeler"];
+  const statuses=["renewed","open","lapsed","lost"];
+  const DAY=86400000;
+  const dateValue = d => {
+    if(typeof d!=="string" || !/^\d{4}-\d{2}-\d{2}$/.test(d)) throw Error("Invalid date");
+    const n=Date.parse(d+"T00:00:00Z");
+    if(!Number.isFinite(n)||new Date(n).toISOString().slice(0,10)!==d) throw Error("Invalid date");
+    return n;
+  };
+  const days=(from,to)=>Math.round((dateValue(to)-dateValue(from))/DAY);
+  const dateAt=(d,n)=>new Date(dateValue(d)+n*DAY).toISOString().slice(0,10);
+  const ratio=(n,d)=>d===0?null:n/d;
+  const rangeValid=(start,end)=>{try{return dateValue(start)<=dateValue(end);}catch{return false;}};
+  const defaultFilters=()=>({cohort:"all",vehicle:"all",start:minDate,end:maxDate});
+  function sample(){
+    const records=[]; const sizes=[38,51,69];
+    cohorts.forEach((cohort,ci)=>{
+      for(let i=0;i<sizes[ci];i++){
+        const k=records.length+1;
+        const vehicle=vehicles[(i+ci*2)%vehicles.length];
+        const dueDate=dateAt(minDate,(i*17+ci*11)%123);
+        const delta=days(snapshot,dueDate);
+        const key=((i*19+ci*7)%100);
+        let status="open";
+        if(delta<=0){const win=[57,69,76][ci];status=key<win?"renewed":key<win+9?"lost":delta< -30?"lapsed":"open";}
+        const consent=k%9===0?false:k%13===0?null:true;
+        const hypotheticalCommission=[260,480,310][vehicles.indexOf(vehicle)]+(k%4)*40;
+        records.push({id:"R-"+String(k).padStart(3,"0"),cohort,vehicle,dueDate,status,consent,hypotheticalCommission});
+      }
+    });
+    return records;
+  }
+  function validate(rows){
+    const ids=new Set();
+    for(const r of rows){
+      if(typeof r.id!=="string" || !r.id || ids.has(r.id)||!cohorts.includes(r.cohort)||!vehicles.includes(r.vehicle)||!statuses.includes(r.status)||!rangeValid(r.dueDate,r.dueDate)||![true,false,null].includes(r.consent)||!Number.isFinite(r.hypotheticalCommission)||r.hypotheticalCommission<0) throw Error("Invalid or duplicate renewal record");
+      if(r.dueDate>snapshot&&r.status!=="open") throw Error("Future deadline must be open in the demo");
+      ids.add(r.id);
+    }
+    return rows;
+  }
+  function filter(rows,f){
+    if(!rangeValid(f.start,f.end))throw Error("Choose a valid inclusive date range");
+    return rows.filter(r=>(f.cohort==="all"||r.cohort===f.cohort)&&(f.vehicle==="all"||r.vehicle===f.vehicle)&&r.dueDate>=f.start&&r.dueDate<=f.end);
+  }
+  function queueEligible(r){
+    const delta=days(snapshot,r.dueDate);
+    return r.status==="open"&&r.consent===true&&delta>=-30&&delta<=30;
+  }
+  const queue=rows=>rows.filter(queueEligible).slice().sort((a,b)=>a.dueDate.localeCompare(b.dueDate)||a.id.localeCompare(b.id));
+  function metrics(rows){
+    const o={total:rows.length,due:0,renewed:0,openDue:0,lapsed:0,lost:0,future:0,open:0,eligible:0,suppressed:0,outside:0,eligiblePotential:0};
+    rows.forEach(r=>{
+      if(r.dueDate<=snapshot){
+        o.due++;
+        if(r.status==="renewed")o.renewed++;
+        if(r.status==="open")o.openDue++;
+        if(r.status==="lapsed")o.lapsed++;
+        if(r.status==="lost")o.lost++;
+      }else{o.future++;}
+      if(r.status==="open"){
+        o.open++;
+        if(r.consent!==true)o.suppressed++;
+        else if(queueEligible(r)){o.eligible++;o.eligiblePotential+=r.hypotheticalCommission;}
+        else{o.outside++;}
+      }
+    });
+    o.rate=ratio(o.renewed,o.due);
+    return o;
+  }
+  const group=(rows,field,values)=>values.map(value=>({value,...metrics(rows.filter(r=>r[field]===value))}));
+  const priority=r=>{const n=days(snapshot,r.dueDate);return n<0?"Overdue":n===0?"Due today":n<=7?"Due within 7 days":"Upcoming";};
+  function nextAction(r){return days(snapshot,r.dueDate)<0?"Check renewal status; review appropriate follow-up":"Verify due date and permission; review reminder";}
+  const csvEscape=v=>'"'+String(v).replaceAll('"','""')+'"';
+  function csv(rows){
+    return ["record_id,vehicle,cohort,renewal_due,days_to_due,priority,hypothetical_gross_commission_inr,review_step",...queue(rows).map(r=>[r.id,r.vehicle,r.cohort,r.dueDate,days(snapshot,r.dueDate),priority(r),r.hypotheticalCommission,nextAction(r)].map(csvEscape).join(","))].join("\r\n");
+  }
+  function tests(){
+    const result=[];
+    const check=(name,fn)=>{try{result.push({name,pass:fn()===true});}catch(e){result.push({name,pass:false,error:String(e)});}};
+    const record=(id,dueDate,status,consent=true,commission=300,cohort=cohorts[0],vehicle=vehicles[0])=>({id,dueDate,status,consent,hypotheticalCommission:commission,cohort,vehicle});
+    check("158 synthetic opportunities have unique IDs and valid fields",()=>validate(sample()).length===158&&new Set(sample().map(r=>r.id)).size===158);
+    check("Date range is inclusive and invalid ranges fail",()=>{const r=[record("A","2026-12-01","renewed"),record("B","2026-12-31","open"),record("C","2027-01-01","open")];let failed=false;try{filter(r,{...defaultFilters(),start:"2027-01-01",end:"2026-12-31"});}catch{failed=true;}return failed&&filter(r,{...defaultFilters(),start:"2026-12-01",end:"2026-12-31"}).length===2;});
+    check("December 31 is due; January is future and excluded from rate",()=>{const m=metrics([record("A",snapshot,"renewed"),record("B","2027-01-01","open")]);return m.due===1&&m.future===1&&m.rate===1;});
+    check("Zero denominator is unavailable",()=>metrics([]).rate===null&&metrics([record("A","2027-01-01","open")]).rate===null);
+    check("Unequal cohorts use pooled counts, not average percentages",()=>{const rows=[record("A",snapshot,"renewed"),...Array.from({length:9},(_,i)=>record("B"+i,snapshot,i<2?"renewed":"lost",true,300,cohorts[1]))];return metrics(rows).rate===0.3&&group(rows,"cohort",cohorts)[0].rate===1;});
+    check("Opt-out and unresolved permission exclude open records",()=>queue([record("A",snapshot,"open",false),record("B",snapshot,"open",null),record("C",snapshot,"open")]).map(r=>r.id).join()==="C");
+    check("Closed, lost, and elapsed workflow outcomes do not enter queue",()=>queue(["renewed","lapsed","lost"].map((s,i)=>record("X"+i,snapshot,s))).length===0);
+    check("±30-day review window includes boundary days only",()=>queue([-31,-30,30,31].map(n=>record("R"+n,dateAt(snapshot,n),"open"))).map(r=>r.id).join()==="R-30,R30");
+    check("Eligible hypothetical commission is the gross sum only",()=>{const m=metrics([record("A",snapshot,"open",true,300),record("B",snapshot,"open",false,900),record("C","2027-01-10","open",true,400),record("D",snapshot,"lost",true,700)]);return m.eligible===2&&m.eligiblePotential===700&&m.suppressed===1;});
+    check("Cohort, vehicle and date filters intersect",()=>{const r=[record("A",snapshot,"open"),record("B",snapshot,"open",true,300,cohorts[1]),record("C",snapshot,"open",true,300,cohorts[0],vehicles[1])];return filter(r,{cohort:cohorts[0],vehicle:vehicles[0],start:snapshot,end:snapshot}).map(r=>r.id).join()==="A";});
+    check("All due statuses and open partitions reconcile",()=>{const m=metrics(sample());return m.due===m.renewed+m.openDue+m.lapsed+m.lost&&m.total===m.due+m.future&&m.open===m.eligible+m.suppressed+m.outside;});
+    check("CSV exports eligible rows only with deterministic priority",()=>{const r=[record("A",snapshot,"open",true,300),record("B",snapshot,"open",false),record("C","2026-12-22","open")];let v=csv(r).split("\r\n");return v.length===3&&v[1].startsWith('"C",')&&v[2].startsWith('"A",')&&!v.join().includes('"B"');});
+    check("Invalid duplicate IDs and impossible future outcomes are rejected",()=>{let n=0;try{const r=record("A",snapshot,"open");validate([r,r]);}catch{n++;}try{validate([record("B","2027-01-01","renewed")]);}catch{n++;}return n===2;});
+    return result;
+  }
+  return {snapshot,minDate,maxDate,cohorts,vehicles,days,dateAt,defaultFilters,validate,sample,filter,queueEligible,queue,metrics,group,priority,nextAction,csv,tests};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=RenewalLens;
+</script>
+<script id="ui">
+(() => {
+  "use strict";
+  const L=RenewalLens, records=L.validate(L.sample());
+  const $=id=>document.getElementById(id);
+  const fmt=n=>Number(n).toLocaleString("en-IN");
+  const inr=n=>"₹"+fmt(n);
+  const pct=n=>n===null?"—":(n*100).toFixed(1)+"%";
+  const note=(label,value,foot,featured=false)=>'<article class="metric'+(featured?' feature':'')+'"><div class="label">'+label+'</div><div class="big">'+value+'</div><div class="foot">'+foot+'</div></article>';
+  const cell=x=>"<td>"+x+"</td>";
+  const num=x=>'<td class="num">'+x+"</td>";
+  const empty=(cols,msg)=>'<tr><td colspan="'+cols+'" class="empty">'+msg+'</td></tr>';
+  let current=[];
+  function filters(){return {cohort:$("cohort").value,vehicle:$("vehicle").value,start:$("start").value,end:$("end").value};}
+  function render(){
+    const f=filters();
+    try{
+      current=L.filter(records,f);
+      $("filter-status").className="small";
+      $("filter-status").textContent=fmt(current.length)+" fictional renewal records in the selected window. All panels use this selection.";
+      $("export").disabled=false;
+    }catch(e){
+      current=[];$("filter-status").className="small error";$("filter-status").textContent=e.message;
+      $("export").disabled=true;
+    }
+    const m=L.metrics(current);
+    $("metrics").innerHTML=[
+      note("Due to date",fmt(m.due),"Selected renewal deadlines on/before snapshot"),
+      note("Renewed",fmt(m.renewed),"Due records marked renewed"),
+      note("Renewal rate",pct(m.rate),"Pooled renewed ÷ due records",true),
+      note("Eligible review",fmt(m.eligible),"Open, permission-recorded ±30 days"),
+      note("Upcoming deadlines",fmt(m.future),"After snapshot, excluded from rate"),
+      note("Open, due",fmt(m.openDue),"Due but unresolved at snapshot"),
+      note("Lost / elapsed",fmt(m.lost+m.lapsed),fmt(m.lost)+" lost · "+fmt(m.lapsed)+" elapsed"),
+      note("Potential commission",inr(m.eligiblePotential),"Hypothetical gross sum; all eligible convert",true)
+    ].join("");
+    const g=L.group(current,"cohort",L.cohorts); const maxDue=Math.max(1,...g.map(r=>r.due));
+    $("chart").innerHTML=g.map(r=>{
+      const parts=[["renewed",r.renewed],["open",r.openDue],["lapsed",r.lapsed],["lost",r.lost]];
+      return '<div class="bar-row"><strong>'+r.value+'</strong><div class="track" role="img" aria-label="'+r.value+': '+parts.map(([k,n])=>k+' '+n).join(', ')+'">'+parts.map(([k,n])=>'<span class="segment '+k+'" style="width:'+n/maxDue*100+'%"></span>').join("")+'</div><span class="barval">'+fmt(r.due)+' / '+pct(r.rate)+'</span></div>';
+    }).join("");
+    $("decision").innerHTML=[
+      ["Open opportunities",m.open],["Eligible reviews",m.eligible],["Permission hold",m.suppressed],["Outside review window",m.outside]
+    ].map(([name,n])=>"<div><strong>"+fmt(n)+"</strong><span>"+name+"</span></div>").join("");
+    $("insight").textContent=m.eligible===0?"No eligible review records in this selection. No action is queued.":fmt(m.eligible)+" eligible of "+fmt(m.open)+" open records; "+fmt(m.suppressed)+" require permission resolution and "+fmt(m.outside)+" are outside the review window. Potential "+inr(m.eligiblePotential)+" is gross and hypothetical.";
+    const breakdown=L.group(current,"vehicle",L.vehicles);
+    $("vehicle-rows").innerHTML=breakdown.map(r=>"<tr>"+cell(r.value)+num(fmt(r.due))+num(fmt(r.renewed))+num(pct(r.rate))+num(fmt(r.openDue))+num(fmt(r.future))+num(fmt(r.eligible))+num(inr(r.eligiblePotential))+"</tr>").join("");
+    const q=L.queue(current);$("queue-meta").textContent=fmt(q.length)+" eligible fictional review records · earliest due first · closed and permission-suppressed excluded";
+    $("queue").innerHTML=q.length?q.map(r=>{
+      const d=L.days(L.snapshot,r.dueDate),prio=L.priority(r);
+      return "<tr>"+cell("<strong>"+r.id+"</strong>")+cell(r.vehicle+" · "+r.cohort)+cell(r.dueDate)+num(d>0?"+"+d:d)+cell('<span class="tag '+(d<0?'warn':d>7?'neutral':'')+'">'+prio+'</span>')+num(inr(r.hypotheticalCommission))+cell(L.nextAction(r))+"</tr>";
+    }).join(""):empty(7,"No eligible reviews match the current filters.");
+    $("export").disabled=$("export").disabled||q.length===0;
+  }
+  ["cohort","vehicle","start","end"].forEach(id=>$(id).addEventListener("change",render));
+  $("reset").addEventListener("click",()=>{const f=L.defaultFilters();Object.entries(f).forEach(([key,value])=>{$(key).value=value;});render();});
+  $("export").addEventListener("click",()=>{if(L.queue(current).length===0)return;const url=URL.createObjectURL(new Blob([L.csv(current)],{type:"text/csv;charset=utf-8"}));const link=document.createElement("a");link.href=url;link.download="synthetic-renewal-review.csv";document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);});
+  const results=L.tests(),passed=results.filter(t=>t.pass).length;
+  $("test-summary").textContent=passed+"/"+results.length+" checks passed";
+  $("test-list").innerHTML=results.map(t=>'<li class="'+(t.pass?'pass':'fail')+'">'+(t.pass?"PASS":"FAIL")+" · "+t.name+"</li>").join("");
+  render();
+})();
+</script>
+</body>
+</html>
