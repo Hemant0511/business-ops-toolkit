@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="color-scheme" content="dark"><meta name="description" content="Synthetic B2B outbound campaign planning and human-review simulation by Hemant. No outreach or integration.">
+<title>OutboundOS | Campaign automation demo</title>
+<style>
+:root{--bg:#081624;--card:#102235;--card2:#13293d;--ink:#ebf5fc;--muted:#a1bacb;--faint:#6e8da1;--stroke:#284359;--teal:#56e6cf;--teal2:#197e79;--gold:#f9ca73;--bad:#f4a6a6;--blue:#90beff;--shadow:0 12px 30px #0003;--r:15px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#15374a 0,transparent 48%),var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select{font:inherit}button,input,select,a{outline-offset:3px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal)}
+.container{max-width:1440px;margin:0 auto;padding:24px clamp(16px,4vw,54px) 48px}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--teal)}.top{display:flex;gap:18px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--stroke);padding:0 0 18px;margin-bottom:27px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;font-size:19px}.logo{width:38px;height:38px;background:linear-gradient(155deg,var(--teal),#34a7cb);border-radius:10px;display:grid;place-items:center;color:#08212b;font-size:23px;font-weight:900}.topright{color:var(--muted);font-size:12px}.tag{display:inline-block;padding:3px 10px;border:1px solid var(--stroke);border-radius:30px;white-space:nowrap;font-weight:700;font-size:12px}.tag.teal{background:#1b625b55;border-color:#2c847a;color:var(--teal)}.tag.gold{background:#7c5c2b35;border-color:#725932;color:var(--gold)}.tag.bad{background:#823e3e30;border-color:#845156;color:var(--bad)}.tag.blue{background:#3461a134;color:var(--blue);border-color:#417ac0}
+h1{margin:2px 0 5px;letter-spacing:-.035em;font-size:clamp(27px,3vw,44px);line-height:1.17}h2{font-size:18px;letter-spacing:-.01em;margin:0}h3{font-size:15px;margin:0 0 7px}p{margin:0}.sub{color:var(--muted);max-width:850px}.hero{display:flex;gap:18px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}.legal{padding:13px 16px;border:1px solid #35645f;background:#143d3b66;border-radius:10px;display:flex;gap:13px;align-items:start;margin-bottom:22px}.legal b{color:var(--teal);display:block}.legal p{color:#b5d7d1;font-size:13px}.signal{color:var(--teal);font-size:20px;line-height:1}.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric{background:linear-gradient(150deg,var(--card2),var(--card));border:1px solid var(--stroke);border-radius:var(--r);padding:15px;min-width:0;box-shadow:var(--shadow)}.metric .label{font-size:12px;color:var(--muted);font-weight:650;min-height:2.9em}.metric .value{font-size:clamp(24px,3vw,35px);line-height:1.3;font-weight:830;letter-spacing:-.035em}.metric .desc{font-size:12px;line-height:1.4;color:var(--faint)}.metric .value.accent{color:var(--teal)}.metric .value.warn{color:var(--gold)}
+.panel{background:var(--card);border:1px solid var(--stroke);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin-bottom:16px}.panel-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:14px}.panel-head p{color:var(--muted);font-size:12px}.form{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1.2fr;gap:12px}.field label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px}.field input,.field select{width:100%;background:#0b1b2b;border:1px solid #365164;color:var(--ink);padding:9px 10px;border-radius:9px;min-height:43px;min-width:0}.field input[type=date]{color-scheme:dark}.field input[type=range]{padding:0;height:24px;min-height:24px;accent-color:var(--teal)}.field small{font-size:11px;color:var(--faint)}.scope-line{display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px}.btn{border:1px solid #47647b;color:var(--ink);background:#18354c;font-weight:700;padding:8px 11px;border-radius:8px;cursor:pointer;font-size:12px;white-space:nowrap}.btn:hover{background:#25506a}.btn.primary{background:#2bd5bd;color:#102a34;border-color:#2bd5bd}.btn.primary:hover{background:#76efdd}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.ghost{background:transparent;color:var(--muted)}.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;align-items:start}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.step{border:1px solid var(--stroke);background:var(--card2);padding:12px 10px;border-radius:11px;min-width:0}.day{font-size:11px;color:var(--teal);font-weight:800;letter-spacing:.06em;text-transform:uppercase}.step .name{font-size:14px;font-weight:750;margin:4px 0}.step .info{font-size:11px;color:var(--muted)}.flow-list{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:105px 1fr 32px;align-items:center;gap:9px;font-size:12px}.bar{height:9px;border-radius:10px;background:#213b4d;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#258e91,var(--teal));border-radius:10px}.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--teal);font-weight:750}.smallnote{margin-top:12px;font-size:12px;color:var(--muted)}.tablewrap{overflow:auto;border-radius:10px;border:1px solid var(--stroke)}table{border-collapse:collapse;width:100%;min-width:900px;font-size:13px}th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left;background:#0b1b2b;white-space:nowrap;position:sticky;top:0}th,td{padding:12px 11px;border-bottom:1px solid var(--stroke);vertical-align:middle}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#19344988}td .mini{font-size:11px;color:var(--muted)}.score{width:42px;font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}.score.low{color:var(--muted)}.account{font-weight:750}.right{text-align:right}.tablist{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tablist .btn[aria-pressed=true]{background:var(--teal);color:#0b2630;border-color:var(--teal)}.draftgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.detail{border:1px solid var(--stroke);background:#0b1b2b;border-radius:10px;padding:15px}.detail dt{color:var(--muted);font-size:12px}.detail dd{margin:1px 0 12px;font-weight:700}.draftbox{background:#0b1b2b;border:1px solid var(--stroke);border-radius:10px;padding:15px;color:#c6dae5;white-space:pre-line}.draftbox .subject{color:var(--teal);font-weight:800;margin-bottom:12px}.detail .row{display:flex;gap:8px;flex-wrap:wrap}.reason-list{margin:12px 0 0;padding-left:20px;font-size:13px;color:var(--muted)}.reason-list li{margin:3px 0}.empty{padding:30px;text-align:center;color:var(--muted)}.foot{border-top:1px solid var(--stroke);padding-top:15px;font-size:12px;color:var(--faint);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.notice{font-size:12px;color:var(--teal);min-height:18px;margin-top:7px}.warning{color:var(--gold)}.info-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.info-cards .detail{font-size:13px;color:var(--muted)}.info-cards b{color:var(--ink)}
+@media(max-width:1120px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.form{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.container{padding-top:15px}.topright{display:none}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:first-child{grid-column:1/-1}.form{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.draftgrid,.info-cards{grid-template-columns:1fr}.panel{padding:12px}.panel-head{align-items:start;flex-direction:column}.hero h1{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="container">
+<header class="top"><div class="brand"><div class="logo" aria-hidden="true">O</div>OutboundOS <span class="tag teal">Sandbox</span></div><div class="topright">PORTFOLIO PROJECT &nbsp; / &nbsp; HEMANT</div></header>
+<section class="hero"><div><div class="eyebrow">Revenue operations · 01 / campaign orchestration</div><h1>B2B outbound campaign planner</h1><p class="sub">Turn synthetic account intent into segmented, consent-aware multi-touch plans. Prioritise the next eligible action and keep every draft behind a human review gate.</p></div><span class="tag gold">Dry run · no messages sent</span></section>
+<div class="legal"><span class="signal" aria-hidden="true">◈</span><div><b>Simulation only — no outreach or integrations</b><p>All records, activities and drafts are fictional. The date uses current synthetic record attributes and historical touches; it is not a point-in-time audit. Touch caps do not establish permission to contact anyone. Review approvals are session-only demonstrations, never a send or export to a live system.</p></div></div>
+<section class="metrics" aria-label="Campaign planning metrics" id="metrics" aria-live="polite"></section>
+<section class="panel" aria-labelledby="controls-title"><div class="panel-head"><div><h2 id="controls-title">Planning controls</h2><p>Change assumptions to recalculate the dry-run queue.</p></div><button class="btn ghost" id="reset">Reset defaults</button></div>
+<div class="form">
+<div class="field"><label for="segment">Account segment</label><select id="segment"><option value="all">All segments</option><option>SaaS</option><option>Fintech</option><option>Retail</option><option>Logistics</option></select></div>
+<div class="field"><label for="asof">Simulation date (UTC)</label><input type="date" id="asof" value="2026-12-31" min="2026-12-15" max="2027-01-31"></div>
+<div class="field"><label for="cap">Rolling 7-day touch cap</label><select id="cap"><option value="1">1 / contact</option><option value="2" selected>2 / contact</option><option value="3">3 / contact</option></select></div>
+<div class="field"><label for="threshold">Minimum fit score: <output id="score-label" for="threshold">55</output></label><input type="range" id="threshold" min="0" max="100" value="55" step="5"><small>Out of 100, rule-based</small></div>
+<div class="field"><label for="search">Find demo account or role</label><input id="search" type="search" placeholder="e.g. A03 or CFO" autocomplete="off"></div>
+</div>
+<div class="scope-line"><span id="scope">Planning...</span><span>Touch cap includes prior simulated touches on current day and six preceding UTC dates.</span></div></section>
+<div class="grid2">
+<section class="panel" aria-labelledby="cadence-title"><div class="panel-head"><div><h2 id="cadence-title">Four-touch cadence blueprint</h2><p>Minimum gaps, not a guaranteed schedule.</p></div><span class="tag blue">21-day plan window</span></div><div class="steps">
+<div class="step"><div class="day">Day 0</div><div class="name">Intro email</div><div class="info">Problem context + question</div></div><div class="step"><div class="day">Day 3</div><div class="name">Social touch</div><div class="info">Insight-led draft, no DM</div></div><div class="step"><div class="day">Day 7</div><div class="name">Call task</div><div class="info">Human call preparation</div></div><div class="step"><div class="day">Day 12</div><div class="name">Close loop</div><div class="info">One polite final draft</div></div>
+</div><p class="smallnote">The next action is anchored to enrolment and spacing from the last completed cadence touch. A reached cap delays an action; opt-outs and completed sequences stay blocked.</p></section>
+<section class="panel" aria-labelledby="segment-title"><div class="panel-head"><div><h2 id="segment-title">Segment distribution</h2><p>Deduplicated, in-scope targets by segment</p></div></div><div id="segment-chart" class="flow-list" aria-label="Segment counts"></div><p class="smallnote">Includes suppressed and low-fit contacts so the funnel reconciles.</p></section>
+</div>
+<section class="panel" aria-labelledby="queue-title"><div class="panel-head"><div><h2 id="queue-title">Action review queue</h2><p>Sort by status and fit; inspect a single next action per deduplicated target.</p></div><button class="btn" id="export">Export simulated review CSV</button></div>
+<div class="tablist" aria-label="Filter by status" id="tabs">
+<button class="btn" data-filter="all" aria-pressed="true">All records</button><button class="btn" data-filter="ready" aria-pressed="false">Ready to review</button><button class="btn" data-filter="scheduled" aria-pressed="false">Scheduled</button><button class="btn" data-filter="blocked" aria-pressed="false">Blocked / done</button>
+</div>
+<div class="tablewrap"><table><thead><tr><th>Account / target</th><th>Segment</th><th>Score</th><th>Next action</th><th>Status / reason</th><th>Eligible date</th><th class="right">Inspect</th></tr></thead><tbody id="rows"></tbody></table></div><div id="queue-note" class="notice" role="status"></div>
+</section>
+<section class="panel" aria-labelledby="detail-title"><div class="panel-head"><div><h2 id="detail-title">Draft &amp; decision details</h2><p>Select any row to inspect the rule-based decision. Content is fictional.</p></div><span class="tag teal" id="detail-badge">Review gate</span></div><div id="detail" class="draftgrid"></div></section>
+<section class="panel" aria-labelledby="rules-title"><div class="panel-head"><h2 id="rules-title">Guardrails by design</h2></div><div class="info-cards">
+<div class="detail"><b>Conservative suppression</b><p>Contact records collapse by stable target key. Any duplicate's explicit contact opt-out or any account-level suppression blocks all matching targets.</p></div>
+<div class="detail"><b>Explainable prioritisation</b><p>Fit (40), engagement (30), buying intent (20) and recency (10). Below-threshold targets never receive a draft. Scores are not AI predictions.</p></div>
+<div class="detail"><b>Human controls</b><p>Frequency cap, cadence gaps, hold and closed-stage exclusions; every ready draft needs review. No contact details, network access, CRM, or send action.</p></div>
+</div></section>
+<footer class="foot"><span>Hemant · AI-assisted educational portfolio prototype · synthetic data only</span><span>Standalone HTML / CSS / JavaScript · offline simulation</span></footer>
+</main>
+<script id="engine">
+(function(root,factory){const api=factory();if(typeof module==="object"&&module.exports)module.exports=api;else root.OutboundOS=api})(typeof globalThis!=="undefined"?globalThis:this,function(){
+"use strict";
+const DAY=86400000, BASE="2026-12-31", SEGMENTS=["SaaS","Fintech","Retail","Logistics"], ROLES=["VP Sales","COO","CFO","Growth Lead"];
+const CADENCE=[
+ {offset:0,name:"Intro email",channel:"Email draft"},
+ {offset:3,name:"Social touch",channel:"Social draft"},
+ {offset:7,name:"Call task",channel:"Call prep"},
+ {offset:12,name:"Close loop",channel:"Email draft"}
+];
+function stamp(s){if(typeof s!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(s))throw Error("Invalid UTC date");const n=Date.parse(s+"T00:00:00Z");if(!Number.isFinite(n)||new Date(n).toISOString().slice(0,10)!==s)throw Error("Invalid UTC date");return n;}
+function day(s,n=0){return new Date(stamp(s)+DAY*n).toISOString().slice(0,10)}
+function maxDate(...ds){return ds.reduce((a,b)=>a>b?a:b)}
+function range(n,min,max){return Math.min(max,Math.max(min,Number(n)||0))}
+function score(r){return range(r.fit,0,40)+range(r.engagement,0,30)+range(r.intent,0,20)+range(r.recency,0,10)}
+function key(r){return String(r.accountId)+"|"+String(r.targetId)}
+function makeRows(){
+ const rows=[];
+ for(let i=0;i<28;i++){
+   const accountId="A"+String(i+1).padStart(2,"0"), targetId="T"+String(i+1).padStart(2,"0"), segment=SEGMENTS[i%4], role=ROLES[i%4];
+   const completed=i%5===0?4:i%5===1?2:i%5===2?1:0;
+   const enrolled=day(BASE,-(completed?CADENCE[completed-1].offset+(i%4)+2:i%13));
+   const touches=[];
+   for(let j=0;j<completed;j++)touches.push({date:day(enrolled,CADENCE[j].offset),step:j});
+   // Independent marketing contact history can consume the shared frequency cap.
+   if(i%6===3)touches.push({date:day(BASE,-2),step:null});
+   if(i%7===3)touches.push({date:day(BASE,-1),step:null});
+   if(i%8===3)touches.push({date:BASE,step:null});
+   rows.push({accountId,targetId,account:"Demo Account "+accountId,role,segment,enrolled,updated:day(BASE,-(i%3)),fit:20+(i*7)%21,engagement:8+(i*11)%23,intent:4+(i*3)%17,recency:2+(i*5)%9,optOut:i===6||i===18,accountSuppress:i===13,stage:i===10?"hold":i===22?"closed":"active",touches});
+ }
+ // Four redundant observations: newer data wins, but suppression is sticky across duplicates.
+ rows.push({...rows[3],updated:day(BASE,-20),fit:3,stage:"closed",touches:[]});
+ rows.push({...rows[5],updated:day(BASE,-30),optOut:true,touches:[]});
+ rows.push({...rows[13],updated:day(BASE,-1),accountSuppress:false,touches:[]});
+ rows.push({...rows[11],updated:day(BASE,-15),touches:[{date:day(BASE,-1),step:null}]});
+ // A second target inside a suppressed account shows account-level enforcement.
+ rows.push({...rows[13],targetId:"T29",role:"Growth Lead",accountSuppress:false,enrolled:day(BASE,-4),fit:39,engagement:29,intent:19,recency:9,touches:[]});
+ return rows;
+}
+function normalize(rows){
+ const groups=new Map(),blocked=new Set();for(const r of rows){if(r.accountSuppress)blocked.add(r.accountId);let k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r);}
+ return [...groups.values()].map(g=>{
+  const newest=g.reduce((a,b)=>b.updated>=a.updated?b:a);
+  const histories=new Map();for(const r of g)for(const t of r.touches||[]){stamp(t.date);histories.set(t.date+"|"+(t.step===null?"other":t.step),{date:t.date,step:t.step})}
+  return {...newest,optOut:g.some(r=>r.optOut),accountSuppress:blocked.has(newest.accountId),touches:[...histories.values()].sort((a,b)=>a.date.localeCompare(b.date)),observations:g.length};
+ });
+}
+function countTouches(touches,date){const from=day(date,-6);return touches.filter(t=>t.date>=from&&t.date<=date).length}
+function plan(r,config){
+ const asof=config.asof;stamp(asof);const cap=Number(config.cap), threshold=Number(config.threshold);
+ if(!Number.isInteger(cap)||cap<1||cap>3)throw Error("Cap outside supported range");
+ if(!Number.isFinite(threshold)||threshold<0||threshold>100)throw Error("Threshold outside supported range");
+ const fitScore=score(r), history=r.touches.filter(t=>t.date<=asof), base={...r,fitScore,touchCount:countTouches(history,asof),next:null,eligible:null,capDelayed:false};
+ const blocked=reason=>({...base,status:"blocked",reason});
+ if(r.accountSuppress)return blocked("Account-level suppression");
+ if(r.optOut)return blocked("Contact opt-out");
+ if(r.stage==="hold")return blocked("Human hold");
+ if(r.stage==="closed")return blocked("Closed opportunity");
+ if(fitScore<threshold)return blocked("Below score threshold");
+ const completed=new Set(history.filter(t=>Number.isInteger(t.step)&&t.step>=0&&t.step<CADENCE.length).map(t=>t.step));
+ const next=CADENCE.findIndex((_,i)=>!completed.has(i));
+ if(next<0)return {...base,status:"done",reason:"Cadence complete"};
+ const enrolled=r.enrolled;stamp(enrolled);
+ const last=history.filter(t=>Number.isInteger(t.step)&&t.step>=0&&t.step<CADENCE.length).sort((a,b)=>b.date.localeCompare(a.date))[0];
+ const minGap=next===0?0:CADENCE[next].offset-CADENCE[next-1].offset;
+ const blueprint=day(enrolled,CADENCE[next].offset);
+ let due=maxDate(asof,blueprint,last?day(last.date,minGap):enrolled);
+ const initial=due;
+ const horizon=day(asof,21);
+ while(due<=horizon&&countTouches(history,due)>=cap)due=day(due,1);
+ if(due>horizon)return {...base,status:"blocked",reason:"Outside planning window"};
+ const capDelayed=due>initial;
+ return {...base,next:{...CADENCE[next],index:next},eligible:due,capDelayed,status:due===asof?"ready":"scheduled",reason:due===asof?"Human review required":capDelayed?"Touch cap deferred":"Cadence spacing / enrolment"};
+}
+function rollup(rows,config){
+ const query=String(config.search||"").toLowerCase().trim();
+ const canonical=normalize(rows);
+ const scoped=canonical.filter(r=>(config.segment==="all"||r.segment===config.segment)&&(!query||[r.account,r.role,r.targetId,r.accountId].some(v=>v.toLowerCase().includes(query))));
+ const plans=scoped.map(r=>plan(r,config));
+ const statusOrder={ready:0,scheduled:1,blocked:2,done:3};
+ plans.sort((a,b)=>statusOrder[a.status]-statusOrder[b.status]||b.fitScore-a.fitScore||key(a).localeCompare(key(b)));
+ const counts={observations:scoped.reduce((n,r)=>n+r.observations,0),targets:scoped.length,accounts:new Set(scoped.map(r=>r.accountId)).size,ready:0,scheduled:0,blocked:0,done:0,capDelayed:0,segments:Object.fromEntries(SEGMENTS.map(s=>[s,0]))};
+ plans.forEach(p=>{counts[p.status]++;counts.segments[p.segment]++;if(p.capDelayed)counts.capDelayed++});
+ return {plans,counts};
+}
+function draft(p){
+ if(!p.next||p.status!=="ready"&&p.status!=="scheduled")return null;
+ const subject=["Demo introduction | "+p.segment,"Demo insight | "+p.segment,"Demo call preparation","Demo permission-based close"][p.next.index];
+ const snippets=[
+  "Hello [role],\n\nI’m preparing a fictional example of how "+p.segment.toLowerCase()+" teams might improve pipeline visibility. Would it be useful to compare how lead review and internal follow-up are handled? No product or result is implied.\n\nHemant — illustrative draft only",
+  "Illustrative social note: In a synthetic "+p.segment.toLowerCase()+" scenario, a consistent lead review process could reduce missed follow-up. Would a short discussion of current handoffs be relevant?\n\nNo live profile, connection, DM or posting.",
+  "Human call preparation (do not dial):\n• Confirm applicable permissions and preferred contact channel.\n• Ask about pipeline handoffs and current follow-up process.\n• Record a fictional disposition; if no interest, stop the cadence.\n\nThis is a task template, not an automated call.",
+  "Hello [role],\n\nClosing the loop on the hypothetical discussion about pipeline operations. No further follow-up is planned unless an appropriate new request is received.\n\nHemant — illustrative draft only"
+ ];
+ return {subject,body:snippets[p.next.index].replace("[role]",p.role)};
+}
+function tests(){
+ const config={asof:BASE,cap:2,threshold:0,segment:"all",search:""};
+ const simple={accountId:"X",targetId:"Y",account:"Demo Account X",role:"CFO",segment:"SaaS",enrolled:BASE,updated:BASE,fit:40,engagement:30,intent:20,recency:10,optOut:false,accountSuppress:false,stage:"active",touches:[]};
+ const all=makeRows(),canonical=normalize(all),roll=rollup(all,config);
+ const capCase={...simple,touches:[{date:day(BASE,-6),step:null},{date:BASE,step:null}]};
+ const nextCase={...simple,enrolled:day(BASE,-10),touches:[{date:day(BASE,-1),step:0}]};
+ const suppressed=normalize([simple,{...simple,updated:day(BASE,-1),optOut:true}])[0];
+ const accountBlocked=normalize([{...simple,accountSuppress:true},{...simple,targetId:"Z"}])[1];
+ const cases=[
+  [all.length===33&&canonical.length===29,"33 observations deduplicate to 29 targets"],
+  [normalize([simple,{...simple,updated:day(BASE,-1),fit:1}])[0].fit===40,"Latest target facts win regardless of input order"],
+  [plan(suppressed,config).reason==="Contact opt-out"&&!draft(plan(suppressed,config)),"Stale opt-out remains blocked; no draft"],
+  [plan(accountBlocked,config).reason==="Account-level suppression","Account suppression covers a second target"],
+  [normalize([{...simple,touches:[{date:BASE,step:null}]},{...simple,touches:[{date:BASE,step:null}]}])[0].touches.length===1,"Duplicate historical touch counted once"],
+  [countTouches(capCase.touches,BASE)===2&&plan(capCase,config).eligible===day(BASE,1)&&plan(capCase,config).capDelayed,"7-day cap defers to first eligible UTC date"],
+  [countTouches([{date:day(BASE,-7),step:null}],BASE)===0,"Rolling window excludes exactly seven days prior"],
+  [plan(nextCase,config).eligible===day(BASE,2)&&plan(nextCase,config).next.index===1,"Cadence preserves spacing from last touch"],
+  [plan({...simple,touches:[{date:day(BASE,1),step:0}]},config).next.index===0,"Future touch ignored on earlier as-of date"],
+  [plan({...simple,stage:"hold"},config).status==="blocked"&&plan({...simple,stage:"closed"},config).status==="blocked","Hold and closed opportunities blocked"],
+  [score(simple)===100&&plan({...simple,fit:1,engagement:1,intent:1,recency:1},{...config,threshold:5}).status==="blocked","Scoring valid and low-fit suppressed"],
+  [roll.counts.ready+roll.counts.scheduled+roll.counts.blocked+roll.counts.done===roll.counts.targets,"Status counts reconcile"],
+  [rollup(all,{...config,segment:"Retail",search:"A03"}).plans.length===1,"Segment and search filters compose"],
+  [!draft(plan({...simple,touches:CADENCE.map((_,i)=>({date:day(BASE,-i),step:i}))},config)),"Completed cadence cannot generate a draft"]
+ ];
+ return cases.map(([pass,name])=>({pass:Boolean(pass),name}));
+}
+return {BASE,SEGMENTS,CADENCE,makeRows,normalize,score,plan,rollup,draft,day,countTouches,key,tests};
+});
+</script>
+<script id="ui">
+(function(){
+"use strict";const O=OutboundOS,$=id=>document.getElementById(id),rows=O.makeRows();
+let model=null,selected=null,tab="all",approved=new Set();
+const defaults={segment:"all",asof:O.BASE,cap:2,threshold:55,search:""};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function config(){return {segment:$("segment").value,asof:$("asof").value||O.BASE,cap:+$("cap").value,threshold:+$("threshold").value,search:$("search").value}}
+function state(){return config()}
+function tag(p){const name={ready:approved.has(O.key(p))?"Reviewed (demo)":"Ready for review",scheduled:"Scheduled",blocked:"Blocked",done:"Complete"}[p.status];const cls={ready:"teal",scheduled:"gold",blocked:"bad",done:"blue"}[p.status];return '<span class="tag '+cls+'">'+esc(name)+'</span>'}
+function dateFmt(d){return d?new Intl.DateTimeFormat("en",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"}).format(new Date(d+"T00:00:00Z")):"—"}
+function filtered(){return model.plans.filter(p=>tab==="all"||p.status===tab||tab==="blocked"&&p.status==="done")}
+function exportable(){return filtered().filter(p=>p.status==="ready"||p.status==="scheduled")}
+function render(clear){
+ if(clear)approved.clear();
+ const cfg=config();
+ try{model=O.rollup(rows,cfg)}catch(error){$("queue-note").textContent="Planning settings invalid: "+error.message;return}
+ const c=model.counts;
+ $("score-label").textContent=cfg.threshold;
+ $("metrics").innerHTML=[
+  ["Unique targets",c.targets,"After deduplication · "+c.observations+" input observations",""],
+  ["Ready today",c.ready,"Drafts requiring human review","accent"],
+  ["Scheduled",c.scheduled,"Future eligible action dates","warn"],
+  ["Blocked / completed",c.blocked+c.done,c.blocked+" blocked · "+c.done+" complete",""],
+  ["Cap-deferred",c.capDelayed,"Included within scheduled","warn"]
+ ].map(([name,value,desc,cls])=>'<article class="metric"><div class="label">'+esc(name)+'</div><div class="value '+cls+'">'+value+'</div><div class="desc">'+esc(desc)+'</div></article>').join("");
+ $("scope").textContent=c.targets+" deduplicated targets · "+c.accounts+" accounts · "+dateFmt(cfg.asof);
+ $("segment-chart").innerHTML=O.SEGMENTS.map(s=>'<div class="barrow"><span>'+esc(s)+'</span><div class="bar" aria-hidden="true"><span style="width:'+(c.targets?100*c.segments[s]/c.targets:0)+'%"></span></div><span class="num">'+c.segments[s]+'</span></div>').join("");
+ renderQueue();
+}
+function renderQueue(){
+ const list=filtered();
+ $("rows").innerHTML=list.length?list.map(p=>'<tr><td><div class="account">'+esc(p.account)+'</div><div class="mini">'+esc(p.targetId)+" · "+esc(p.role)+'</div></td><td>'+esc(p.segment)+'</td><td><span class="score '+(p.fitScore<config().threshold?"low":"")+'">'+p.fitScore+'/100</span></td><td>'+esc(p.next?p.next.name:"—")+'</td><td>'+tag(p)+'<div class="mini">'+esc(p.reason)+'</div></td><td>'+esc(dateFmt(p.eligible))+'</td><td class="right"><button class="btn" data-key="'+esc(O.key(p))+'" aria-label="Review '+esc(p.account+" "+p.targetId)+'">Review</button></td></tr>').join(""):'<tr><td colspan="7" class="empty">No matching targets. Change the filters to explore another segment.</td></tr>';
+ $("export").disabled=exportable().length===0;
+ const current=list.find(p=>O.key(p)===selected)||list[0];
+ selected=current?O.key(current):null;
+ detail(current);
+ $("queue-note").textContent=list.length+" shown · "+approved.size+" ready drafts marked reviewed in this session. No sends enabled.";
+}
+function detail(p){
+ if(!p){$("detail").innerHTML='<div class="empty">No target selected.</div>';$("detail-badge").textContent="No selection";return}
+ const d=O.draft(p);
+ $("detail-badge").textContent=p.status==="ready"&&approved.has(O.key(p))?"Reviewed — no send":p.status==="ready"?"Needs review":p.status==="scheduled"?"Future action":p.status==="done"?"Sequence complete":"Suppressed";
+ const breakdown='Fit '+p.fit+'/40 · engagement '+p.engagement+'/30 · intent '+p.intent+'/20 · recency '+p.recency+'/10';
+ $("detail").innerHTML='<div class="detail"><dl><dt>Selected target</dt><dd>'+esc(p.account+" / "+p.role+" / "+p.targetId)+'</dd><dt>Rule-based score</dt><dd>'+p.fitScore+'/100</dd><dt>Score components</dt><dd>'+esc(breakdown)+'</dd><dt>Touches in current 7-day window</dt><dd>'+p.touchCount+' / '+config().cap+'</dd><dt>Next eligible date</dt><dd>'+esc(dateFmt(p.eligible))+'</dd></dl><div class="row">'+tag(p)+'</div><ul class="reason-list"><li>'+esc(p.reason)+'</li><li>'+p.observations+' source observation(s), deduplicated</li><li>'+esc(p.next?p.next.channel:"Draft unavailable")+'</li></ul></div><div class="detail"><h3>'+(d?"Illustrative message or task":"No draft available")+'</h3>'+(d?'<div class="draftbox"><div class="subject">'+esc(d.subject)+'</div>'+esc(d.body)+'</div>':'<p class="smallnote">Suppression, low score, holds, closed opportunities or a complete cadence stop draft generation.</p>')+'<div class="row" style="margin-top:12px"><button id="review-toggle" class="btn primary" '+(p.status==="ready"?"":"disabled")+'>'+((approved.has(O.key(p))?"Undo review decision":"Mark reviewed (simulation)"))+'</button></div><p class="smallnote">Marking reviewed does not send, schedule, contact, or transmit anything.</p></div>';
+ $("review-toggle").addEventListener("click",()=>{if(p.status!=="ready")return;const k=O.key(p);approved.has(k)?approved.delete(k):approved.add(k);renderQueue();$("review-toggle").focus()});
+}
+$("rows").addEventListener("click",e=>{const b=e.target.closest("[data-key]");if(b){selected=b.dataset.key;detail(model.plans.find(p=>O.key(p)===selected));$("detail-title").scrollIntoView({block:"start"});}});
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;tab=b.dataset.filter;for(const t of $("tabs").querySelectorAll("button"))t.setAttribute("aria-pressed",String(t===b));renderQueue()});
+for(const id of ["segment","asof","cap","threshold","search"]){$(id).addEventListener(id==="threshold"||id==="search"?"input":"change",()=>render(true));}
+$("reset").addEventListener("click",()=>{for(const [id,value]of Object.entries(defaults))$(id).value=value;tab="all";selected=null;for(const t of $("tabs").querySelectorAll("button"))t.setAttribute("aria-pressed",String(t.dataset.filter==="all"));render(true)});
+$("export").addEventListener("click",()=>{const data=exportable();if(!data.length)return;const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';const lines=[["synthetic_account","target_id","role","segment","score","action","next_eligible_utc","status","review_decision"],...data.map(p=>[p.account,p.targetId,p.role,p.segment,p.fitScore,p.next.name,p.eligible,p.status,approved.has(O.key(p))?"reviewed_demo":"pending"])].map(r=>r.map(quote).join(",")).join("\r\n");const url=URL.createObjectURL(new Blob([lines],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=url;a.download="outboundos-synthetic-review.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$("queue-note").textContent="Exported "+data.length+" fictional planning rows (no real contact details)."});
+render(true);
+})();
+</script>
+</body></html>
